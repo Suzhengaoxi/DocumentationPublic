@@ -1,0 +1,16 @@
+title: "AGD200"
+subtitle: "Dual Axis Controller with Integrated Drives"
+version: "3.5"
+doc_type: manual
+doc_id: ""
+author: "AL"
+date: "2026-11-15"
+status: Draft
+template: "Agito AN Template - Navy.docx"
+topic: "AGD200 Product Manual"  # Short name for footer
+cover_label: "PRODUCT MANUAL"
+cover_image: "product.png"      # hero photo on the cover (relative to this folder)
+
+merge_table_cells: true   # comparison tables: say a shared spec once
+merge_table_chapters: 1   # Chapter 1 only; Installation pinouts keep plain formatting
+table_sentence_breaks: true   # one sentence per line inside table cells

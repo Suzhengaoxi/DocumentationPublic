@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "access": "customer",
+      "id": "agd200",
+      "origin": {
+        "commit": "7b1c03b41ea6b9c9fb470167489f582b1510e481",
+        "node": "docs-private",
+        "source": "04PublicDocuments/02 PRODUCT MANUALS/AGD200"
+      },
+      "path": "02 PRODUCT MANUALS/AGD200",
+      "status": "current"
+    },
+    {
+      "access": "customer",
+      "id": "keyword-reference",
+      "origin": {
+        "commit": "814e4ff812cab8c5924fb8fe38759265f87f6e9c",
+        "node": "docs-private",
+        "source": "04PublicDocuments/03 USER MANUALS/KeywordReference/source"
+      },
+      "path": "03 USER MANUALS/00 KEYWORD REFERENCE MANUAL",
+      "status": "current"
+    }
+  ]
+}
