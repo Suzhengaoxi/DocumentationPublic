@@ -22,7 +22,7 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-24'
+last_updated: '2026-11-30'
 doc_revision: '2026.11'
 ---
 # DualLoopOn
@@ -52,6 +52,8 @@ With `DualLoopOn = 1`, the velocity feedback is taken from the auxiliary-encoder
 The active result is reported by [DualLoopStat](DualLoopStat.md). The pseudo dual-loop variant ([DualEncSwapOn](DualEncSwapOn.md)) and the range-limited variant ([DualEncMode](DualEncMode.md) / [DualEncRange](DualEncRange.md)) further modify which feedback the position loop uses.
 
 On multi-axis CONTROLLER drives using `AuxAsPDPosOn = 0`, axis A takes its motor encoder from B, B from C, and C from A. Each axis uses the next encoder's last complete position, position change per tick and velocity. The velocity loop applies `DualLoopFact` to the velocity. Commutation uses the position and its change per tick.
+
+On a gantry master whose [GantryDLoopOn](../../12-gantry-control/01-general-variables/GantryDLoopOn.md) is 1, a nonzero `DualLoopOn` is refused with error `310`. With `GantryDLoopOn` = 2 (AGM800, two load encoders) `DualLoopOn` = 1 is allowed: the load encoders sit on the main inputs and the motor encoders on aux, and each axis keeps commutating on its aux encoder.
 
 ## Examples
 

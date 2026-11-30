@@ -22,7 +22,7 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-24'
+last_updated: '2026-11-30'
 doc_revision: '2026.11'
 language: zh-CN
 ---
@@ -53,6 +53,8 @@ language: zh-CN
 当前激活的结果由 [DualLoopStat](DualLoopStat.md) 报告。伪双环变体（[DualEncSwapOn](DualEncSwapOn.md)）和范围限制变体（[DualEncMode](DualEncMode.md) / [DualEncRange](DualEncRange.md)）进一步修改位置环所使用的反馈。
 
 在 `AuxAsPDPosOn = 0` 的多轴 CONTROLLER 驱动器上，A 轴使用 B 轴的电机编码器，B 轴使用 C 轴的，C 轴使用 A 轴的。每个轴从下一轴最近一个完整采样周期读取位置、每周期位置增量和速度。速度环对速度应用 `DualLoopFact`，换相使用位置及其每周期增量。
+
+龙门主轴的 [GantryDLoopOn](../../12-gantry-control/01-general-variables/GantryDLoopOn.md) 为 1 时，非零的 `DualLoopOn` 返回错误 `310`。`GantryDLoopOn` = 2（AGM800，两个负载编码器）时允许 `DualLoopOn` = 1：负载编码器接主输入、电机编码器接辅助输入，各轴继续以辅助编码器换相。
 
 ## 示例
 
