@@ -1,8 +1,8 @@
 {
   "manual": "Keyword Reference Manual",
-  "version": "2026.11",
-  "generated": "2026-11-30",
-  "document_count": 993,
+  "version": "2026.12",
+  "generated": "2026-12-01",
+  "document_count": 994,
   "documents": [
     {
       "path": "01-keyword-usage-and-syntax/complex-can-code.md",
@@ -11532,6 +11532,19 @@
         "zh-CN": {
           "path": "02-keywords/21-engineering-units/PosUnitUnt.zh.md",
           "sha256": "7c4f4fb918c092a205f1cf67ba91c802892fe13e1dfa6087af5aa14018f1bd78"
+        }
+      }
+    },
+    {
+      "path": "02-keywords/21-engineering-units/UserAxis.md",
+      "keyword": "UserAxis",
+      "last_updated": "2026-12-01",
+      "doc_revision": "2026.12",
+      "sha256": "e307db09eb659945ec6887826d68b57f2110d560414132df5bad7404a65316f1",
+      "variants": {
+        "zh-CN": {
+          "path": "02-keywords/21-engineering-units/UserAxis.zh.md",
+          "sha256": "003154de0fffadcca63073611e44b9711c940ebf8c396ea55da9f72cccbb10f9"
         }
       }
     },
