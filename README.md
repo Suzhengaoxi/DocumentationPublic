@@ -9,8 +9,12 @@ here cannot be merged.
 **To change a document, edit its source in Documentation and open the pull
 request there.** A document is published here when its entry in Documentation's
 `PROMOTION_WHITELIST.yaml` is approved (N31). The keyword reference is published
-again whenever its source in Documentation changes.
+again whenever its source in Documentation changes, and its PDFs are built again
+whenever their cover, version or revision history there changes too.
 
 Each promotion that changes this repository is tagged `promotion-1.N`. A
 document's PDFs, one per language, are assets of the release of the tag that
-first published its current version; `promotion.json` names that release.
+first published its current version; `promotion.json` names that release. The
+keyword reference's item also names, as `pdf_commit`, the Documentation commit
+its PDFs were built from. A withdrawn document's PDFs are deleted from every
+release; a superseded one's stay.

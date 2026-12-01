@@ -25,11 +25,12 @@
         "source": "04PublicDocuments/03 USER MANUALS/KeywordReference/source"
       },
       "path": "03 USER MANUALS/00 KEYWORD REFERENCE MANUAL",
+      "pdf_commit": "3466a3df50fbaa29b0745fb34017f794f60e169b",
       "pdfs": {
         "en": "keyword-reference.en.pdf",
         "zh-CN": "keyword-reference.zh-CN.pdf"
       },
-      "release": "promotion-1.2",
+      "release": "promotion-1.3",
       "status": "current"
     }
   ]
