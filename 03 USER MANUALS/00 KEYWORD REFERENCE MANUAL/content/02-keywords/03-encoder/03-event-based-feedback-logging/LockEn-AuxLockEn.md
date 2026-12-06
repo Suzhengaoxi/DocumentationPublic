@@ -25,16 +25,18 @@ Enables or disables event-based feedback logging.
 When `LockEn` transitions `0 → 1` the firmware:
 
 1. Resets the event counter [LockCntr](LockCntr-AuxLockCntr.md) to `0`.
-2. Resets the internal elapsed-cycle timer (the source of [LockTimeTable](LockTimeTable-LockTimeTabB.md)) to `0`. It then increments by one every control cycle while logging is enabled.
+2. Resets the internal elapsed-cycle timer (the source of [LockTimeTable](LockTimeTable-LockTimeTabB.md)) to `0`. Once started, it increments by one every control cycle while logging is enabled. See the C28346 and C28388 exception below for when it starts.
 3. Configures the trigger hardware for the source and edge selected by [LockSrc](LockSrc-AuxLockSrc.md) and clears any pending trigger flag.
 
 Writing `LockEn=1` while it is already `1` does **not** re-arm or reset the counter/timer — the reset only happens on the disabled → enabled transition.
 
 On AGM800 and AGM800-EC Central-i masters, this transition also ends the previous session's position-capture read. No reply requested before the re-arm becomes the new session's first capture, including the reply to a read still outstanding at the transition: that reply is discarded when it arrives.
 
+**C28346 and C28388 — `LockEn` on C28346 firmware builds containing the fix for Firmware-Main issue #2998, and on C28388 axis A from firmware builds containing Firmware-Main #1155.** After `LockEn` transitions to `1` and the firmware configures the strobe, the second control interrupt after setup discards pending edges, starts the elapsed-cycle timer, and enables capture, in that order. The first edge after the capture gate opens is eligible, even if it arrives before the following interrupt. Two full control periods are 122.07 µs at 16,384 Hz (C28346) and 125 µs at 16,000 Hz (C28388), but the actual interval from strobe setup to capture enable depends on the interrupt phase at setup. Writing `LockEn=0` cancels a pending arm.
+
 ### Capture pipeline
 
-While enabled, each control cycle the firmware advances the timer and checks for a trigger:
+Once capture is armed, each control cycle the firmware advances the timer and checks for a trigger:
 
 - **Digital incremental / SIN-COS encoders** — the position is latched in hardware at the instant of the trigger edge (a true hardware capture), so the recorded value is exact to the trigger moment.
 - **Absolute / other non-incremental encoders** — hardware capture is not available; the firmware records the most recent polled feedback position. The trigger must persist long enough to be seen at the control-cycle rate, and the value is the position at the polling instant (slightly delayed relative to the true trigger instant).
@@ -77,8 +79,8 @@ For digital incremental and SIN/COS encoders the position is latched in hardware
 
 ## Edge cases
 
-- **Motor off.** Capture works whenever the encoder is being read; `LockEn=1` will latch events even when the axis is moved by hand.
-- **In motion.** Permitted to write `LockEn` while moving; the capture arms on the next cycle and the running motion is not disturbed.
+- **Motor off.** Once capture is armed, events can be latched while the axis is moved by hand, provided the encoder is being read. Where the C28346 and C28388 arming sequence above applies, wait for the capture gate to open before triggering an event.
+- **In motion.** Permitted to write `LockEn` while moving; the running motion is not disturbed. Capture arms on the next cycle except where the C28346 and C28388 arming sequence above applies.
 - **Already armed.** Writing `LockEn=1` while it is already `1` is a no-op — the counter and elapsed-cycle timer are reset *only* on the disabled→enabled transition.
 - **Event-generation conflict (standalone only).** On non-Central-i products the capture pin is shared with event generation. Arming `LockEn=1` forces [EventOn](../../18-event-generation/EventOn.md)=0 (and vice-versa). The Central-i remote drives have independent hardware so the two features can coexist.
 - **Tables full.** Once both [LockValTable](LockValTable-LockValTabB.md) and `LockValTabB` are full the history stops, but `LockCntr` and [LockVal](LockVal-AuxLockVal.md) keep updating on every further event. Disarm and re-arm to start over.

@@ -12,9 +12,9 @@ language: zh-CN
 
 ## 概述
 
-`LockTimeTable` 和 `LockTimeTabB` 存储每个触发事件发生的时间，以自反馈记录使能以来经过的控制周期数表示（当 [LockEn](LockEn-AuxLockEn.md) 从禁用变为使能时，经过周期计时器复位为 0，并每个控制周期递增一次）。它们是位置历史数组 [LockValTable](LockValTable-LockValTabB.md) / `LockValTabB` 的时间戳对应项，在相同的索引 [LockCntr](LockCntr-AuxLockCntr.md) 处写入。当 `LockTimeTable` 填满时，记录继续写入 `LockTimeTabB`。
+`LockTimeTable` 和 `LockTimeTabB` 以计时器启动后经过的控制周期数记录各触发事件的时间。当 [LockEn](LockEn-AuxLockEn.md) 从禁用变为使能时，已逝周期计时器复位为 0。计时器通常在记录使能时启动，并在每个控制周期递增一次。对于包含 Firmware-Main #2998 修复的 C28346 固件构建，以及包含 Firmware-Main #1155 的 C28388 固件构建的 A 轴，使用 `LockEn` 时，计时器改在选通配置完成后的第二次控制中断启动，此时捕获门打开。时间戳不计入等待使能的时段。它们是位置历史数组 [LockValTable](LockValTable-LockValTabB.md) / `LockValTabB` 的时间戳对应项，在相同的索引 [LockCntr](LockCntr-AuxLockCntr.md) 处写入。当 `LockTimeTable` 填满时，记录继续写入 `LockTimeTabB`。
 
-要将存储值转换为秒，需乘以控制周期时间（控制采样间隔）。在标准产品上，控制环以 16384 Hz 运行，因此每个计数为 1/16384 s ≈ 61.035 µs；在快速采样产品上，它以 65536 Hz 运行，因此每个计数为 1/65536 s ≈ 15.259 µs。例如，标准产品上存储值为 1000 对应于记录使能后 1000 × 61.035 µs ≈ 61.0 ms。
+要将存储值转换为秒，需乘以控制周期时间（控制采样间隔）。在标准产品上，控制环以 16384 Hz 运行，因此每个计数为 1/16384 s ≈ 61.035 µs；在快速采样产品上，它以 65536 Hz 运行，因此每个计数为 1/65536 s ≈ 15.259 µs。例如，标准产品上存储值为 1000 对应于计时器启动后 1000 × 61.035 µs ≈ 61.0 ms。
 
 时间戳本身就是经过周期计数，因此其分辨率恰好为一个控制周期。在不同周期捕获的两个事件总是至少相差一个计数，而一个事件的时间戳反映的是它被处理的那个周期，而非触发边沿的精确子周期时刻。由于每个控制周期最多记录一个事件（见 [LockCntr](LockCntr-AuxLockCntr.md)），落在同一周期内的任何触发边沿共享该单一时间戳。
 
