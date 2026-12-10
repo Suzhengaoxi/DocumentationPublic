@@ -45,7 +45,7 @@ language: zh-CN
 
 当 $|\text{PosErr}| \le \text{SettleTol}[n]$ 时认为在窗口内。单位为用户单位，与 [PosErr](../01-kinematics-status/PosErr.md) 相同。每个索引默认 `10`，保存到 Flash，可在运动中修改。不含该关键字的旧参数文件加载后取默认值。
 
-窗口 A、B、C 相互独立，不要求嵌套；但宽窗口通常先进入，所以当 `SettleTol[1] > SettleTol[2] > SettleTol[3]` 时，[SettleSamples](SettleSamples.md) 中的整定时间满足 A ≤ B ≤ C。
+窗口 A、B、C 相互独立，不要求嵌套；但宽窗口通常先进入，所以当 `SettleTol[1] > SettleTol[2] > SettleTol[3]` 时，[SettleMeas](SettleMeas.md) 中的整定时间满足 A ≤ B ≤ C。
 
 ## 示例
 
@@ -63,5 +63,5 @@ ASettleTol[4]=1000
 
 ## 另请参阅
 
-- [SettleStat](SettleStat.md)、[SettleTime](SettleTime.md)、[SettleSamples](SettleSamples.md)
+- [SettleStat](SettleStat.md)、[SettleTime](SettleTime.md)、[SettleMeas](SettleMeas.md)
 - [InTargetTol](InTargetTol.md) — `InTargetStat` 使用的单一窗口，含义不变

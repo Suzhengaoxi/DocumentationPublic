@@ -19,4 +19,4 @@
 | 9 | [SettleStat](SettleStat.md) | 常开窗口和运动后窗口 A、B、C 的按位到位状态。 |
 | 10 | [SettleTol](SettleTol.md) | 到位窗口 A、B、C 和常开窗口的容差。 |
 | 11 | [SettleTime](SettleTime.md) | 各到位窗口的驻留时间。 |
-| 12 | [SettleSamples](SettleSamples.md) | 上次运动的运动时间及各窗口整定时间。 |
+| 12 | [SettleMeas](SettleMeas.md) | 上次运动的运动时间及各窗口整定时间（ms）。 |

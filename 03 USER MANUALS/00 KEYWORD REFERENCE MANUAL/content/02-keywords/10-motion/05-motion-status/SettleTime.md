@@ -93,5 +93,5 @@ ASettleTime[4]=0     ; always-on bit follows the error with no dwell
 
 ## See also
 
-- [SettleStat](SettleStat.md), [SettleTol](SettleTol.md), [SettleSamples](SettleSamples.md)
+- [SettleStat](SettleStat.md), [SettleTol](SettleTol.md), [SettleMeas](SettleMeas.md)
 - [InTargetTime](InTargetTime.md) — dwell of `InTargetStat`, unchanged

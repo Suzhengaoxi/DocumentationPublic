@@ -53,7 +53,7 @@ Every control cycle, after the profiler, each window compares [PosErr](../01-kin
 - The always-on window (bit 0) is judged all the time, including during motion.
 - Only position/velocity control is judged. With the motor off, or in current/force control ([OperationMode](../../08-axis-operation/01-general-keywords/OperationMode.md) `= 0` or `1`), `SettleStat = 0`.
 
-The times at which each window was entered are reported in [SettleSamples](SettleSamples.md).
+The times at which each window was entered are reported in [SettleMeas](SettleMeas.md).
 
 ## Examples
 
@@ -79,5 +79,5 @@ ASettleStat         ; e.g. 63 = always-on + A, B, C latched + A, B unlatched (C 
 
 - [SettleTol](SettleTol.md) — window tolerances
 - [SettleTime](SettleTime.md) — dwell time per window
-- [SettleSamples](SettleSamples.md) — settle times per window
+- [SettleMeas](SettleMeas.md) — settle times per window
 - [InTargetStat](InTargetStat.md) — single-window settling state, unchanged

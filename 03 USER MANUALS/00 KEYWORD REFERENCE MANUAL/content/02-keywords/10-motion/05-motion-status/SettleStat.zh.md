@@ -54,7 +54,7 @@ language: zh-CN
 - 常开窗口（位 0）始终判断，包括运动过程中。
 - 只在位置/速度控制下判断。电机关闭或处于电流/力控制（[OperationMode](../../08-axis-operation/01-general-keywords/OperationMode.md) `= 0` 或 `1`）时 `SettleStat = 0`。
 
-各窗口的进入时间见 [SettleSamples](SettleSamples.md)。
+各窗口的进入时间见 [SettleMeas](SettleMeas.md)。
 
 ## 示例
 
@@ -80,5 +80,5 @@ ASettleStat         ; 例如 63 = 常开 + A、B、C 锁存 + A、B 非锁存（
 
 - [SettleTol](SettleTol.md) — 各窗口容差
 - [SettleTime](SettleTime.md) — 各窗口驻留时间
-- [SettleSamples](SettleSamples.md) — 各窗口的整定时间
+- [SettleMeas](SettleMeas.md) — 各窗口的整定时间
 - [InTargetStat](InTargetStat.md) — 单窗口到位状态，含义不变

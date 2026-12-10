@@ -19,4 +19,4 @@ The table below shows the summary of motion status keywords.
 | 9 | [SettleStat](SettleStat.md) | Bit-mapped state of the always-on window and post-motion windows A, B, C. |
 | 10 | [SettleTol](SettleTol.md) | Tolerances of settling windows A, B, C and the always-on window. |
 | 11 | [SettleTime](SettleTime.md) | Dwell time per settling window. |
-| 12 | [SettleSamples](SettleSamples.md) | Move time and per-window settle times of the last motion. |
+| 12 | [SettleMeas](SettleMeas.md) | Move time and per-window settle times of the last motion, in ms. |

@@ -94,5 +94,5 @@ ASettleTime[4]=0     ; 常开位无驻留，直接跟随误差
 
 ## 另请参阅
 
-- [SettleStat](SettleStat.md)、[SettleTol](SettleTol.md)、[SettleSamples](SettleSamples.md)
+- [SettleStat](SettleStat.md)、[SettleTol](SettleTol.md)、[SettleMeas](SettleMeas.md)
 - [InTargetTime](InTargetTime.md) — `InTargetStat` 的驻留时间，含义不变

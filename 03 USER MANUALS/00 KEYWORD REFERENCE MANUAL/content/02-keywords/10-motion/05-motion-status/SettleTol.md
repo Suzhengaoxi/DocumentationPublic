@@ -44,7 +44,7 @@ Position tolerances of settling windows A, B, C and the always-on window.
 
 A window is "inside" while $|\text{PosErr}| \le \text{SettleTol}[n]$. The value is in user units, like [PosErr](../01-kinematics-status/PosErr.md). The default is `10` for every index; it is saved to flash and can be changed in motion. Parameter files saved by firmware without this keyword load the default.
 
-Windows A, B and C are independent: they need not be nested, but a wider window is normally entered first, so with `SettleTol[1] > SettleTol[2] > SettleTol[3]` the settle times in [SettleSamples](SettleSamples.md) satisfy A ≤ B ≤ C.
+Windows A, B and C are independent: they need not be nested, but a wider window is normally entered first, so with `SettleTol[1] > SettleTol[2] > SettleTol[3]` the settle times in [SettleMeas](SettleMeas.md) satisfy A ≤ B ≤ C.
 
 ## Examples
 
@@ -62,5 +62,5 @@ ASettleTol[4]=1000
 
 ## See also
 
-- [SettleStat](SettleStat.md), [SettleTime](SettleTime.md), [SettleSamples](SettleSamples.md)
+- [SettleStat](SettleStat.md), [SettleTime](SettleTime.md), [SettleMeas](SettleMeas.md)
 - [InTargetTol](InTargetTol.md) — the single window behind `InTargetStat`, unchanged
