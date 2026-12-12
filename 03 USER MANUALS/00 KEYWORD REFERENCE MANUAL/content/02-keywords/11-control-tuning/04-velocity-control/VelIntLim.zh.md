@@ -1,8 +1,6 @@
 ---
 keyword: VelIntLim
 summary: 设置各增益调度组的速度环积分电流上限。
-last_updated: '2026-11-24'
-doc_revision: '2026.11'
 can_code: 915
 availability:
 - controller
@@ -24,6 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
+last_updated: '2026-11-23'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 # VelIntLim

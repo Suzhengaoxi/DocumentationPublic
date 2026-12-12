@@ -1,9 +1,6 @@
 ---
 keyword: LockFifoKeep
 summary: 选择关闭锁存记录时丢弃还是读完 FIFO 中尚未处理的捕获。
-language: zh-CN
-doc_revision: '2026.11'
-last_updated: '2026-11-24'
 can_code: 960
 availability:
 - ci-master
@@ -24,6 +21,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
+last_updated: '2026-11-23'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 # LockFifoKeep

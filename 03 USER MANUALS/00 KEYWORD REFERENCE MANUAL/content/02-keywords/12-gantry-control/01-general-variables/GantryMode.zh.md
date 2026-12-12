@@ -1,8 +1,6 @@
 ---
 keyword: GantryMode
 summary: 选择龙门轴对的坐标系及启用时的偏摆参考值。
-last_updated: '2026-11-24'
-doc_revision: '2026.11'
 can_code: 916
 availability:
 - controller
@@ -24,6 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
+last_updated: '2026-11-23'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 # GantryMode

@@ -34,10 +34,6 @@ overrides:
     range:
     - -2000.0
     - 2000.0
-  agc301-et-bioxtreme:
-    range:
-    - -2000.0
-    - 2000.0
   agd200-et-2d01:
     range:
     - -2000.0

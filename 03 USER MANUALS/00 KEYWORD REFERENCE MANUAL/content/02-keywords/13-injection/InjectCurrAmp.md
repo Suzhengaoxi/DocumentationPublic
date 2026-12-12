@@ -37,11 +37,6 @@ overrides:
     - 0
     - 4000
     default: 133.33333333333334
-  agc301-et-bioxtreme:
-    range:
-    - 0
-    - 4000
-    default: 133.33333333333334
   agd200-et-2d01:
     range:
     - 0

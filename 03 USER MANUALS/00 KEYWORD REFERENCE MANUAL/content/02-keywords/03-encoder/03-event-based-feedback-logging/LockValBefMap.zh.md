@@ -1,7 +1,5 @@
 ---
 summary: 读取最近一次位置锁存事件在误差映射前坐标系中的位置。
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
 keyword: LockValBefMap
 can_code: 957
 availability:
@@ -29,6 +27,8 @@ overrides:
     range:
     - -2251799813685248
     - 2251799813685247
+last_updated: '2026-11-23'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 # LockValBefMap

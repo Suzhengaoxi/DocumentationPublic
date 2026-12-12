@@ -10,7 +10,7 @@ attributes:
   scope: axis
   flash: false
   type: array
-  array_size: 11
+  array_size: 13
   data_type: int32
   ok_in_motion: true
   ok_motor_on: true
@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-07-29'
-doc_revision: '2026.09'
+last_updated: '2026-11-27'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 # ComtStatus

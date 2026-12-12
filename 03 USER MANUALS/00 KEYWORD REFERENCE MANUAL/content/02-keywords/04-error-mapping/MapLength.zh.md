@@ -26,7 +26,7 @@ overrides:
     - 1
     - 3000
 summary: 沿每个误差映射维度的修正点数量。
-last_updated: '2026-10-17'
+last_updated: '2026-11-20'
 doc_revision: '2026.11'
 language: zh-CN
 ---

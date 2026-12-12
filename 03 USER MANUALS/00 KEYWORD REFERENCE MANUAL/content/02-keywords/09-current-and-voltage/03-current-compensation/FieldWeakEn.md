@@ -17,11 +17,15 @@ attributes:
   units: none
   range:
   - 0
-  - 1
+  - 0
   default: 0
   scaling: 1.0
   implemented: final
-overrides: {}
+overrides:
+  ci-master:
+    range:
+    - 0
+    - 1
 last_updated: '2026-11-28'
 doc_revision: '2026.11'
 ---

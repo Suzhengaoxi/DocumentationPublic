@@ -1,8 +1,6 @@
 ---
 keyword: FIFOTorqueTrgt
 summary: 读取或写入指定 EtherCAT 轴的 FIFO 转矩目标。
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
 can_code: 897
 availability:
 - controller
@@ -32,6 +30,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
+last_updated: '2026-11-23'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 # FIFOTorqueTrgt

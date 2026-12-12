@@ -26,7 +26,7 @@ overrides:
     - 1
     - 5000
 summary: 活动误差映射数据开始处的 MapTable 索引。
-last_updated: '2026-10-17'
+last_updated: '2026-11-20'
 doc_revision: '2026.11'
 language: zh-CN
 ---

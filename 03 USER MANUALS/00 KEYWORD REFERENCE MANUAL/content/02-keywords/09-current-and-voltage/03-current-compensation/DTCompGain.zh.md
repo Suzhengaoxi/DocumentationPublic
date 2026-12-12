@@ -21,9 +21,9 @@ attributes:
   default: 0.0
   scaling: 1.0
   implemented: final
-last_updated: '2026-07-30'
-doc_revision: '2026.09'
 overrides: {}
+last_updated: '2026-11-23'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 

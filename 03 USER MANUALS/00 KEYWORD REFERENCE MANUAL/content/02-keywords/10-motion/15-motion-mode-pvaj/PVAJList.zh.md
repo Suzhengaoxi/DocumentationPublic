@@ -18,9 +18,9 @@ attributes:
   default: 0.0
   scaling: 1.0
   implemented: final
-last_updated: '2026-11-24'
-doc_revision: '2026.11'
 overrides: {}
+last_updated: '2026-11-23'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 # PVAJList

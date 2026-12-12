@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: partial
 overrides: {}
-last_updated: '2026-05-29'
-doc_revision: '2026.06'
+last_updated: '2026-12-01'
+doc_revision: '2026.12'
 language: zh-CN
 ---
 # StatReg

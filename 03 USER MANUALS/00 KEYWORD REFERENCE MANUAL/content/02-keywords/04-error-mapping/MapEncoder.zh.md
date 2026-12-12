@@ -14,13 +14,55 @@ attributes:
   ok_in_motion: false
   ok_motor_on: true
   units: none
-  range: null
+  range:
+  - 1
+  - 100
   default: 1
   scaling: 1.0
   implemented: final
-overrides: {}
+overrides:
+  ci-master:
+    range:
+    - 1
+    - 103
+  agd155-af-2a06:
+    range:
+    - 1
+    - 2
+  agd155-af-2a10:
+    range:
+    - 1
+    - 2
+  agd155-ec:
+    range:
+    - 1
+    - 2
+  agd155-ec-var34:
+    range:
+    - 1
+    - 2
+  agd155-ec-var34-3:
+    range:
+    - 1
+    - 2
+  agd156-ec:
+    range:
+    - 1
+    - 2
+  agd101-ec-34a:
+    range:
+    - 1
+    - 2
+  agd101-ec-17a:
+    range:
+    - 1
+    - 2
+  agm800-ec:
+    range:
+    - 1
+    - 102
 summary: 选择由哪个轴编码器驱动每个误差映射维度。
-last_updated: '2026-11-24'
+last_updated: '2026-11-23'
 doc_revision: '2026.11'
 language: zh-CN
 ---

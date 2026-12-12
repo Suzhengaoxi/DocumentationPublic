@@ -26,7 +26,7 @@ overrides:
     range:
     - 0
     - 1470
-    default: 1358.14
+    default: 1350.0
     scaling: 1.526
   agd155-af-2a06:
     range:

@@ -16,7 +16,7 @@ attributes:
   ok_motor_on: false
   units: none
   range:
-  - 0
+  - -1
   - 360
   default: -1
   scaling: 1.0

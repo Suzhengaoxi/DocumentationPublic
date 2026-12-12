@@ -21,11 +21,11 @@ attributes:
   default: 1.0
   scaling: 1.0
   implemented: final
-last_updated: '2026-07-30'
-doc_revision: '2026.09'
 overrides:
   ci-master:
     scope: axis
+last_updated: '2026-07-30'
+doc_revision: '2026.09'
 language: zh-CN
 ---
 

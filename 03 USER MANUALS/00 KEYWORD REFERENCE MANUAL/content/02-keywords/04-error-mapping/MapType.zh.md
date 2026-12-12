@@ -22,7 +22,7 @@ attributes:
   implemented: final
 overrides: {}
 summary: 选择误差映射维度（关闭、1D、2D 或 3D）。
-last_updated: '2026-10-10'
+last_updated: '2026-11-21'
 doc_revision: '2026.11'
 language: zh-CN
 ---

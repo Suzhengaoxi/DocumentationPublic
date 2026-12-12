@@ -17,13 +17,17 @@ attributes:
   units: none
   range:
   - 0
-  - 1
+  - 0
   default: 0
   scaling: 1.0
   implemented: final
-last_updated: '2026-07-30'
-doc_revision: '2026.09'
-overrides: {}
+overrides:
+  ci-master:
+    range:
+    - 0
+    - 1
+last_updated: '2026-11-28'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 

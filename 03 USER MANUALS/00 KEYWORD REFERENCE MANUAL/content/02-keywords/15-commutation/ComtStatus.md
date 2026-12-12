@@ -10,7 +10,7 @@ attributes:
   scope: axis
   flash: false
   type: array
-  array_size: 11
+  array_size: 13
   data_type: int32
   ok_in_motion: true
   ok_motor_on: true

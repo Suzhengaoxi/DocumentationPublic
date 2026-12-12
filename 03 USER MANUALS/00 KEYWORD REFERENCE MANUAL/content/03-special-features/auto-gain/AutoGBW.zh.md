@@ -7,7 +7,6 @@ availability:
 products:
 - agc300-et
 - agc301-et
-- agc301-et-bioxtreme
 - agd155-af-2a06
 - agd155-af-2a10
 - agd200-et-2d01

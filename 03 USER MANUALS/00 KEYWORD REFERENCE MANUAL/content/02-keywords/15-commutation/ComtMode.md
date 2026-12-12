@@ -12,8 +12,8 @@ attributes:
   type: array
   array_size: 34
   data_type: int32
-  ok_in_motion: false
-  ok_motor_on: false
+  ok_in_motion: true
+  ok_motor_on: true
   units: none
   range:
   - -2147483648

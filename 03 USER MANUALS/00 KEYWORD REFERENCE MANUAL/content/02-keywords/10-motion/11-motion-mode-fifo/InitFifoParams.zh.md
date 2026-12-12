@@ -1,8 +1,6 @@
 ---
 keyword: InitFifoParams
 summary: 使用当前 EtherCAT 周期目标初始化指定轴的 FIFO 跟踪状态。
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
 can_code: 896
 availability:
 - controller
@@ -32,6 +30,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
+last_updated: '2026-11-23'
+doc_revision: '2026.11'
 language: zh-CN
 ---
 # InitFifoParams
