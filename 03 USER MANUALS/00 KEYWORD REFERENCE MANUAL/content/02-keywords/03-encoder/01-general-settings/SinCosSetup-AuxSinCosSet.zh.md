@@ -88,7 +88,7 @@ language: zh-CN
 
 ### [6] 插值分辨率（SELRES）
 
-对于主编码器，一个正弦周期对应 $2^{16-\mathrm{SELRES}}$ 个计数。包含 [#2650](https://github.com/akribis-agito/Firmware-Main/pull/2650) 的固件根据实际使用的接口检查整数代码。
+对于主编码器，一个正弦周期对应 $2^{16-\mathrm{SELRES}}$ 个计数。固件 5.3.0 及更高版本根据实际使用的接口检查整数代码。
 
 | 主编码器接口 | SELRES 取值范围 |
 |---|---|

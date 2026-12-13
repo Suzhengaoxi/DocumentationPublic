@@ -24,8 +24,8 @@ overrides:
   agm800-ec:
     units: scaling
     scaling: 1.024
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FricVStribNeg
 
@@ -35,7 +35,7 @@ Stribeck velocity for the negative direction, in counts/s (methods 1 and 5).
 
 ## Overview
 
-`FricVStribNeg` is the speed, in the negative direction, over which the breakaway level fades down to the Coulomb level. It is in counts/s and is entered as a positive number. Available on AGM800 and AGM800-EC (central-i v5). It is new in 5.3.0 (CAN code 922, which carried `StribEps` in rc4).
+`FricVStribNeg` is the speed, in the negative direction, over which the breakaway level fades down to the Coulomb level. It is in counts/s and is entered as a positive number. Available on AGM800 and AGM800-EC (central-i v5). It is new in 5.3.0 (CAN code 922).
 
 ## How it works
 

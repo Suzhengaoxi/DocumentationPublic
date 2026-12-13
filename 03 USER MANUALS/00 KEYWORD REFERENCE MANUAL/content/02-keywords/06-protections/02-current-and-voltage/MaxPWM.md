@@ -72,8 +72,8 @@ overrides:
     - 2813.0
     default: 2812.5
     scaling: 3.125
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # MaxPWM
 
@@ -95,7 +95,7 @@ The limit reserves modulation headroom for low-side current-sampling validation.
 
 For brushless vector control, the firmware limits the output voltage vector using a precomputed `MaxPWM²`. The enhanced-speed-range option in [ControlMode](../../09-current-and-voltage/02-motor-variables/ControlMode.md) changes that vector budget.
 
-On AGD101 17 A and 34 A firmware builds containing the change in PR #2675, the final limit applies after dead-time compensation, in both vector control and bypass. If any phase exceeds `MaxPWM`, the drive scales all three commands by one factor to preserve their line-voltage ratios and reports voltage saturation. In v5.3.0-rc7, compensation follows the vector limit and can raise a phase command above the configured amplitude. Low-side current-sense accuracy also depends on switching delays and analogue settling. [Firmware change](https://github.com/akribis-agito/Firmware-Main/pull/2675)
+On AGD101 17 A and 34 A firmware 5.3.0 and later, the final limit applies after dead-time compensation, in both vector control and bypass. If any phase exceeds `MaxPWM`, the drive scales all three commands by one factor to preserve their line-voltage ratios and reports voltage saturation. In firmware before 5.3.0, compensation follows the vector limit and can raise a phase command above the configured amplitude. Low-side current-sense accuracy also depends on switching delays and analogue settling.
 
 On other products, bypass modes clamp each phase independently to ±`MaxPWM`.
 

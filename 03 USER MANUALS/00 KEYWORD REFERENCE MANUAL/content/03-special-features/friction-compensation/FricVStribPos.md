@@ -24,8 +24,8 @@ overrides:
   agm800-ec:
     units: scaling
     scaling: 1.024
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FricVStribPos
 
@@ -35,7 +35,7 @@ Stribeck velocity for the positive direction, in counts/s (methods 1 and 5).
 
 ## Overview
 
-`FricVStribPos` is the speed, in the positive direction, over which the breakaway level fades down to the Coulomb level. It is in counts/s and is entered as a positive number. Available on AGM800 and AGM800-EC (central-i v5). It is new in 5.3.0 (CAN code 921, which carried `StribVs` in rc4).
+`FricVStribPos` is the speed, in the positive direction, over which the breakaway level fades down to the Coulomb level. It is in counts/s and is entered as a positive number. Available on AGM800 and AGM800-EC (central-i v5). It is new in 5.3.0 (CAN code 921).
 
 ## How it works
 

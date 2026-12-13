@@ -27,8 +27,8 @@ overrides:
     range:
     - -2251799813685248
     - 2251799813685247
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # PosRef
 
@@ -57,7 +57,7 @@ profiler ─► raw reference ─► (offset / moving-average) ─► smoothed r
 
 ### Low-pass settling and rounding
 
-In AGM800 and AGM800-EC firmware containing [Firmware-Main #1177](https://github.com/akribis-agito/Firmware-Main/issues/1177), the final first- and second-order low-pass reference filters retain extra fractional state to correct low-frequency endpoint loss. The reference passed to the existing control and derivative calculations remains in the same fixed-point units; the extra state does not change the absolute position range.
+In AGM800 and AGM800-EC firmware 5.3.0 and later, the final first- and second-order low-pass reference filters retain extra fractional state to correct low-frequency endpoint loss. The reference passed to the existing control and derivative calculations remains in the same fixed-point units; the extra state does not change the absolute position range.
 
 The extra-precision result is first rounded to the nearest internal Q14 step (1/16384 count), with exact halves toward positive infinity. The reported integer position then keeps its existing rounding rule on that Q14 value: nearest integer, with exact halves toward positive infinity (`1.5 → 2`, `-1.5 → -1`). This differs from the virtual encoder's fractional-settling rule. An integer `PosRef` that has stopped changing does not prove all internal fractional state or derived feed-forward terms are constant. Filter settling also remains separate from profiler completion and physical arrival at the target.
 

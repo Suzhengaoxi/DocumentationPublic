@@ -70,7 +70,7 @@ psi_f   = (2/3) * Kt_peak / PolePairs
 AMotTorqConst=0.36    ; 每安培有效值 0.36 N.m，取自数据表
 ```
 
-在包含负载估计器修正（Firmware-Main #2710）的 AGM800 固件中，碰撞检测接受旋转电机的任何正 MotTorqConst 值，包括 1.0。请输入电机数据表中的实际值。
+在 AGM800 固件 5.3.0 及更高版本中，碰撞检测接受旋转电机的任何正 MotTorqConst 值，包括 1.0。请输入电机数据表中的实际值。
 
 ## 另请参阅
 

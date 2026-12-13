@@ -30,11 +30,11 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FIFOTorqueTrgt
 
 Read `FIFOTorqueTrgt` to inspect the working torque target in the axis’s EtherCAT FIFO tracking state. It is a signed 32-bit integer. A cyclic update from the EtherCAT master can replace a value entered at the terminal. Initialising the FIFO also reloads the torque target from the received cyclic data. [InitFifoParams](InitFifoParams.md)
 
-On firmware containing PR #2680, `AFIFOTorqueTrgt` and `AFIFOTorqTrgt` read the same target on axis A. Use the canonical name `FIFOTorqueTrgt` in tools that select keywords from the controller’s About list. Its CAN code is 897. [Firmware PR #2680](https://github.com/akribis-agito/Firmware-Main/pull/2680)
+On firmware 5.3.0 and later, `AFIFOTorqueTrgt` and `AFIFOTorqTrgt` read the same target on axis A. Use the canonical name `FIFOTorqueTrgt` in tools that select keywords from the controller’s About list. Its CAN code is 897.

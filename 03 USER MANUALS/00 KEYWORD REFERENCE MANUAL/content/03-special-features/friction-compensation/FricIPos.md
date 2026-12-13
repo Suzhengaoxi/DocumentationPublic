@@ -21,8 +21,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FricIPos
 
@@ -38,7 +38,7 @@ Methods 2, 3 and 4 use `FricIPos` as a signed level: normally positive. Methods 
 
 Do not use this level to carry gravity or another constant offset; put that in [TorqCompFix](../../02-keywords/09-current-and-voltage/03-current-compensation/TorqCompFix.md) and keep `FricIPos` for friction only.
 
-The keyword is set separately for each direction, so an axis that is lighter one way than the other can be matched. Values saved under 5.3.0-rc4 are not converted. After upgrading from rc4, re-enter the friction settings.
+The keyword is set separately for each direction, so an axis that is lighter one way than the other can be matched.
 
 ## Examples
 

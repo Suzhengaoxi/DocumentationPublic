@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # PDEncDir
 
@@ -57,7 +57,7 @@ APDEncDir=1          ; inverted accumulation direction
 
 On v4 firmware the keyword is reserved.
 
-From FPGA v5.5.0-rc3 every product counts the P/D input in the same direction: direction low counts up. Before that, AGD155-AF, AGD155-EC, AGD200 and AGD301 (and Central-i encoders set to P/D) counted up on direction high, and only AGD101 counted up on direction low. After updating, check the count direction before motion and review any earlier wiring reversal or standalone `PDEncDir` adjustment.
+From FPGA 5.5.0 every product counts the P/D input in the same direction: direction low counts up. Before that, AGD155-AF, AGD155-EC, AGD200 and AGD301 (and Central-i encoders set to P/D) counted up on direction high, and only AGD101 counted up on direction low. After updating, check the count direction before motion and review any earlier wiring reversal or standalone `PDEncDir` adjustment.
 
 ## See also
 

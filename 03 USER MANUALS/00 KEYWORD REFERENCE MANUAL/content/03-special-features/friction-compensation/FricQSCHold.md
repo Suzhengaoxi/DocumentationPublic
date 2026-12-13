@@ -1,6 +1,6 @@
 ---
 keyword: FricQSCHold
-summary: Hold-off before the quadrant-switching kick, in µs (renamed from FricQSCDelay, which was in samples).
+summary: Hold-off before the quadrant-switching kick, in µs.
 availability:
 - ci-master
 can_code: 940
@@ -21,22 +21,22 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FricQSCHold
 
-Hold-off before the quadrant-switching kick, in µs (renamed from FricQSCDelay, which was in samples).
+Hold-off before the quadrant-switching kick, in µs.
 
 ## Overview
 
-`FricQSCHold` delays the quadrant-switching kick after the velocity leaves the band, in microseconds. Available on AGM800 and AGM800-EC (central-i v5). The range is 0 to 250 000 µs and the default is 0 (no delay). It replaces `FricQSCDelay` from 5.3.0-rc4 (same CAN code).
+`FricQSCHold` delays the quadrant-switching kick after the velocity leaves the band, in microseconds. Available on AGM800 and AGM800-EC (central-i v5). The range is 0 to 250 000 µs and the default is 0 (no delay).
 
 ## How it works
 
 The velocity right after a zero crossing is the least reliable part of the move; a short hold-off avoids kicking in a direction that is about to change again. The value is rounded to whole control cycles.
 
-**Units changed.** `FricQSCDelay` counted control cycles; `FricQSCHold` is in microseconds, so the setting means the same time on every product. A value saved under rc4 is read as microseconds, which is a different (much shorter) delay: re-enter it. It only matters when [FricQSCOn](FricQSCOn.md) = 1.
+`FricQSCHold` is in microseconds, so the setting means the same time on every product. It only matters when [FricQSCOn](FricQSCOn.md) = 1.
 
 ## Examples
 

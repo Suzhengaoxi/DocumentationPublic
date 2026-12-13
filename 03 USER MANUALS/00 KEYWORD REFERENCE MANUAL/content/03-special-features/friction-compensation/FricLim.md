@@ -1,6 +1,6 @@
 ---
 keyword: FricLim
-summary: Clamp on the whole friction stage, in % of PeakCL (renamed from StribLim).
+summary: Clamp on the whole friction stage, in % of PeakCL.
 availability:
 - ci-master
 can_code: 925
@@ -21,16 +21,16 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FricLim
 
-Clamp on the whole friction stage, in % of PeakCL (renamed from StribLim).
+Clamp on the whole friction stage, in % of PeakCL.
 
 ## Overview
 
-`FricLim` limits the friction feedforward current to ±`FricLim` % of [PeakCL](../../02-keywords/06-protections/02-current-and-voltage/PeakCL.md). Available on AGM800 and AGM800-EC (central-i v5). It replaces `StribLim` from 5.3.0-rc4 (same CAN code). The range is 0 to 100 and the default is 40. It cannot be changed while the axis is in motion.
+`FricLim` limits the friction feedforward current to ±`FricLim` % of [PeakCL](../../02-keywords/06-protections/02-current-and-voltage/PeakCL.md). Available on AGM800 and AGM800-EC (central-i v5). The range is 0 to 100 and the default is 40. It cannot be changed while the axis is in motion.
 
 ## How it works
 
@@ -38,7 +38,7 @@ The clamp acts on the total output of the stage — the selected model plus any 
 
 The clamp acts before the feedforward filter. With [FFFiltOn](../../02-keywords/11-control-tuning/05-feedforwards/FFFiltOn.md) = 1 and a filter that peaks above unity gain, the filtered friction can briefly go past `FricLim`.
 
-The firmware does not report when the clamp is limiting. `FricLim` is kept as it is for now; whether the friction stage needs its own clamp at all is an open question (Firmware-Main #1423).
+The firmware does not report when the clamp is limiting. `FricLim` is kept as it is for now; whether the friction stage needs its own clamp at all is an open question.
 
 ## Examples
 

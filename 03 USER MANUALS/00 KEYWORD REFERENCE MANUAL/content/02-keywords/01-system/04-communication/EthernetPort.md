@@ -26,8 +26,8 @@ overrides:
     range:
     - 0
     - 65524
-last_updated: '2026-11-01'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # EthernetPort
 
@@ -40,8 +40,8 @@ TCP port for Ethernet communication.
 How the value is used depends on the platform:
 
 - **Standalone controllers and other products** retain their **0–65535** keyword range and existing listening behavior. The standalone "all-to-default" recovery DIP setting forces main port 50000 regardless of the stored value.
-- **AGM800 and AGM800-EC firmware 5.3.0** (from release candidate rc4) accepts the keyword range **0–65524**. At start-up, a saved value in **1024–65524** selects the main command port; push/printf listens at main +10, and the optional PStat listener at main +11 when included in the firmware. Values below 1024, older saved values above 65524, or the "all-to-default" DIP setting select the effective defaults: main 50000, push 50010 and optional PStat 50011. The lower start-up bound is separate from the keyword's allowable range.
-- **Earlier Central-i firmware**, including the 5.3.0 candidates up to rc3, uses fixed main port 50000.
+- **AGM800 and AGM800-EC firmware 5.3.0** accepts the keyword range **0–65524**. At start-up, a saved value in **1024–65524** selects the main command port; push/printf listens at main +10, and the optional PStat listener at main +11 when included in the firmware. Values below 1024, older saved values above 65524, or the "all-to-default" DIP setting select the effective defaults: main 50000, push 50010 and optional PStat 50011. The lower start-up bound is separate from the keyword's allowable range.
+- **Earlier Central-i firmware** uses fixed main port 50000.
 
 ## Reserved port and saved-value recovery
 

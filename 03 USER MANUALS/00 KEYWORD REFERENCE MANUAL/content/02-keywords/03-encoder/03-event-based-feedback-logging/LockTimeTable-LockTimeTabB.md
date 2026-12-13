@@ -1,6 +1,6 @@
 ---
 summary: History arrays storing the controller-cycle time of each logged digital event.
-last_updated: '2026-12-07'
+last_updated: '2026-12-13'
 doc_revision: '2026.12'
 ---
 # LockTimeTable/LockTimeTabB
@@ -11,7 +11,7 @@ History arrays storing the controller-cycle time of each logged digital event.
 
 ## Overview
 
-`LockTimeTable` and `LockTimeTabB` store each trigger event's time as the number of control cycles elapsed since the timer started. When [LockEn](LockEn-AuxLockEn.md) goes from disabled to enabled, the elapsed-cycle timer is reset to 0. It normally starts at logging enable and increments once per control cycle. For `LockEn` on C28346 firmware builds containing the Firmware-Main #2998 fix, and on C28388 axis A from firmware builds containing Firmware-Main #1155, the timer instead starts when the capture gate opens at the second control interrupt after strobe setup. The time stamp excludes the pending-arm interval. They are the time-stamp companions of the position history arrays [LockValTable](LockValTable-LockValTabB.md) / `LockValTabB`, written at the same index, [LockCntr](LockCntr-AuxLockCntr.md). When `LockTimeTable` fills, recording continues into `LockTimeTabB`.
+`LockTimeTable` and `LockTimeTabB` store each trigger event's time as the number of control cycles elapsed since the timer started. When [LockEn](LockEn-AuxLockEn.md) goes from disabled to enabled, the elapsed-cycle timer is reset to 0. It normally starts at logging enable and increments once per control cycle. For `LockEn` on C28346, and on C28388 axis A, in firmware 5.3.0 and later, the timer instead starts when the capture gate opens at the second control interrupt after strobe setup. The time stamp excludes the pending-arm interval. They are the time-stamp companions of the position history arrays [LockValTable](LockValTable-LockValTabB.md) / `LockValTabB`, written at the same index, [LockCntr](LockCntr-AuxLockCntr.md). When `LockTimeTable` fills, recording continues into `LockTimeTabB`.
 
 To convert a stored value to seconds, multiply by the control-cycle period (the control sampling interval). On standard products the control loop runs at 16384 Hz, so each count is 1/16384 s ≈ 61.035 µs; on fast-sampling products it runs at 65536 Hz, so each count is 1/65536 s ≈ 15.259 µs. For example, a stored value of 1000 on a standard product corresponds to 1000 × 61.035 µs ≈ 61.0 ms after the timer started.
 

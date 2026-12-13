@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-10-09'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # VEncFact
 
@@ -43,7 +43,7 @@ Internally the firmware first multiplies the source by `VEncFact` into a 64-bit 
 
 Choosing too aggressive a scale (a large `VEncFact / VEncFactDen` relative to how fast the source moves) makes the number of pulses the virtual encoder must emit in one control cycle exceed what the hardware can produce. If that limit is exceeded while the motor is on, the controller turns the motor off and logs fault **1066** (virtual encoder exceeded the maximum number of pulses per cycle).
 
-In firmware containing [Firmware-Main #1103](https://github.com/akribis-agito/Firmware-Main/issues/1103), writing `VEncFact` while `VEncOn=1` restarts tracking at the new reference instead of replaying the reference change as a pulse burst. The source variable itself is unchanged. See [VEncOn](VEncOn.md) for source-step handling and motor-on protection.
+In firmware 5.3.0 and later, writing `VEncFact` while `VEncOn=1` restarts tracking at the new reference instead of replaying the reference change as a pulse burst. The source variable itself is unchanged. See [VEncOn](VEncOn.md) for source-step handling and motor-on protection.
 
 ## Examples
 

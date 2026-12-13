@@ -22,7 +22,7 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-12-09'
+last_updated: '2026-12-13'
 doc_revision: '2026.12'
 ---
 
@@ -69,7 +69,7 @@ Every field-weakening constant — characteristic current, demagnetising limit, 
 AMotTorqConst=0.36    ; 0.36 N.m per amp RMS, from the data sheet
 ```
 
-On AGM800 firmware with the load-estimator fix (Firmware-Main #2710), collision detection accepts any positive MotTorqConst for rotary motors, including 1.0. Enter the value from the motor data sheet.
+On AGM800 firmware 5.3.0 and later, collision detection accepts any positive MotTorqConst for rotary motors, including 1.0. Enter the value from the motor data sheet.
 
 ## See also
 

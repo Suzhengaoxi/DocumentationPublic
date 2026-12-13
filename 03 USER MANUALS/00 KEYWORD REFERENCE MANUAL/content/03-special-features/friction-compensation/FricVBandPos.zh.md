@@ -1,6 +1,6 @@
 ---
 keyword: FricVBandPos
-summary: 正侧的过零死区，单位为 counts/s（由 FricVBlindPos 更名）。
+summary: 正侧的过零死区，单位为 counts/s。
 availability:
 - ci-master
 can_code: 930
@@ -32,11 +32,11 @@ language: zh-CN
 
 > **AGM800-EC** — 关键字换算采用 16,000 Hz 控制频率，内部值与外部值之间的比例为 `1.024`。读取时除以此系数；允许的写入操作乘以此系数，整数值需舍入。参见 [AGM800-EC 时间与单位](../../02-keywords/01-system/03-timing/AGM800-EC-units.zh.md)。
 
-正侧的过零死区，单位为 counts/s（由 FricVBlindPos 更名）。
+正侧的过零死区，单位为 counts/s。
 
 ## 概述
 
-`FricVBandPos` 设定速度需要进入正侧多远，摩擦环节才给出完整电平。单位为 counts/s，以正数输入。适用于 AGM800 和 AGM800-EC（central-i v5）。它取代 5.3.0-rc4 中的 `FricVBlindPos`（CAN 代码不变）。
+`FricVBandPos` 设定速度需要进入正侧多远，摩擦环节才给出完整电平。单位为 counts/s，以正数输入。适用于 AGM800 和 AGM800-EC（central-i v5）。
 
 ## 工作原理
 
@@ -50,7 +50,7 @@ language: zh-CN
 | 4（间隙） | 通往正侧电平的斜坡宽度 |
 | 象限切换 | 死区：速度离开该带之前不施加补偿电流 |
 
-LuGre（方法 5）不使用死区，而使用 [FricVStribPos](FricVStribPos.md)。死区为 0 表示"在零速处切换"。在 5.3.0-rc4 下保存的值不会被转换。从 rc4 升级后，请重新输入摩擦设置。
+LuGre（方法 5）不使用死区，而使用 [FricVStribPos](FricVStribPos.md)。死区为 0 表示"在零速处切换"。
 
 ## 示例
 

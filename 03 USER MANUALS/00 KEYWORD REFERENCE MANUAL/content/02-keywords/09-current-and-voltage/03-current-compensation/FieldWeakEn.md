@@ -26,8 +26,8 @@ overrides:
     range:
     - 0
     - 1
-last_updated: '2026-11-28'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 
 # FieldWeakEn
@@ -36,7 +36,7 @@ Enables field weakening, allowing operation above the base speed.
 
 ## Overview
 
-Production standalone drives with the #1594 firmware change accept only 0, including when restoring saved parameters. Central-i accepts 0 or 1.
+Production standalone drives with firmware 5.3.0 and later accept only 0, including when restoring saved parameters. Central-i accepts 0 or 1.
 
 Every motor has a *base speed*: the speed at which its own back-EMF consumes the whole DC bus, leaving no voltage to drive current. Above it the machine stops accelerating regardless of what is commanded.
 

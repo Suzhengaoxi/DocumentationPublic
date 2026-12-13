@@ -38,4 +38,4 @@ language: zh-CN
 
 调用 `InitFifoParams` 会把接收到的位置目标和转矩目标复制到指定轴的 FIFO 跟踪状态，并将该轴的位置、速度和电流跟踪偏移量清零。在线性插补模式下，固件会根据当前 EtherCAT 运行模式初始化插补器。[FIFOPosType](FIFOPosType.zh.md) · [FIFOPosTrgt](FIFOPosTrgt.zh.md) · [FIFOTorqueTrgt](FIFOTorqueTrgt.zh.md)
 
-在包含固件 PR #2680 的版本上，`AInitFifoParams` 和 `AInitFifoParms` 都会在 A 轴执行同一命令。对于从控制器 About 列表选择关键字的工具，请使用正式名称 `InitFifoParams`。其 CAN 编号为 896。 [固件 PR #2680](https://github.com/akribis-agito/Firmware-Main/pull/2680)
+在固件 5.3.0 及更高版本上，`AInitFifoParams` 和 `AInitFifoParms` 都会在 A 轴执行同一命令。对于从控制器 About 列表选择关键字的工具，请使用正式名称 `InitFifoParams`。其 CAN 编号为 896。

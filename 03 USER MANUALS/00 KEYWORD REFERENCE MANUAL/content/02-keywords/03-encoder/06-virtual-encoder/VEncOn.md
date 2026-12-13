@@ -57,7 +57,7 @@ If the required number of pulses in one cycle exceeds the hardware limit while t
 
 ### Restarting tracking after a source change
 
-In firmware containing [Firmware-Main #1103](https://github.com/akribis-agito/Firmware-Main/issues/1103), writing `VEncSrc`, `VEncFact` or `VEncFactDen` while enabled restarts tracking at the new source/reference. The reference change is discarded rather than emitted as a catch-up pulse burst. This resets the tracker, not the selected source variable.
+In firmware 5.3.0 and later, writing `VEncSrc`, `VEncFact` or `VEncFactDen` while enabled restarts tracking at the new source/reference. The reference change is discarded rather than emitted as a catch-up pulse burst. This resets the tracker, not the selected source variable.
 
 A source-value step whose scaled magnitude exceeds the product's per-cycle pulse capacity also restarts tracking, after modulo-wrap compensation. Subsequent ordinary source motion is followed from the new reference. With the motor on, a real over-capacity source step still turns the motor off and reports fault **1066**; the existing tracker-output over-capacity protection also remains. Initial enable or explicit source/scale reconfiguration does not itself count as source motion merely because the old stored reference differs.
 

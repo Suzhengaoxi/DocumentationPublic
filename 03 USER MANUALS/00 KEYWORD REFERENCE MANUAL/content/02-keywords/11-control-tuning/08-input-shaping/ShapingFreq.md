@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # ShapingFreq
 
@@ -51,7 +51,7 @@ $$
 
 The lowest usable frequency depends on the length of the shaper's history buffer, which differs by product. If a non-zero configured frequency is below the minimum or above the maximum, the shaper is disabled for the axis and a warning is logged to the [ErrLog](../../07-status-and-faults/ErrLog.md).
 
-On C2000 or C28388 firmware containing [#2650](https://github.com/akribis-agito/Firmware-Main/pull/2650), a 16 kHz control loop with a 50-sample history accepts an enabled frequency from 323.232330322265625 Hz (raw value 21183354) through 500 Hz. Use **324 Hz** as the lowest whole-Hz setting. A zero entry disables that stage. The largest stored delay is 49 samples. Even at 500 Hz a stage needs 32 samples, so this configuration has room for one enabled stage. Other sample rates and buffer lengths have different limits.
+On C2000 or C28388 firmware 5.3.0 and later, a 16 kHz control loop with a 50-sample history accepts an enabled frequency from 323.232330322265625 Hz (raw value 21183354) through 500 Hz. Use **324 Hz** as the lowest whole-Hz setting. A zero entry disables that stage. The largest stored delay is 49 samples. Even at 500 Hz a stage needs 32 samples, so this configuration has room for one enabled stage. Other sample rates and buffer lengths have different limits.
 
 ## How it works
 

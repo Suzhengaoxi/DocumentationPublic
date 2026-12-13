@@ -1,6 +1,6 @@
 ---
 summary: Enables or disables event-based feedback logging.
-last_updated: '2026-12-07'
+last_updated: '2026-12-13'
 doc_revision: '2026.12'
 ---
 # LockEn/AuxLockEn
@@ -32,7 +32,7 @@ Writing `LockEn=1` while it is already `1` does **not** re-arm or reset the coun
 
 On AGM800 and AGM800-EC Central-i masters, this transition also ends the previous session's position-capture read. No reply requested before the re-arm becomes the new session's first capture, including the reply to a read still outstanding at the transition: that reply is discarded when it arrives.
 
-**C28346 and C28388 — `LockEn` on C28346 firmware builds containing the fix for Firmware-Main issue #2998, and on C28388 axis A from firmware builds containing Firmware-Main #1155.** After `LockEn` transitions to `1` and the firmware configures the strobe, the second control interrupt after setup discards pending edges, starts the elapsed-cycle timer, and enables capture, in that order. The first edge after the capture gate opens is eligible, even if it arrives before the following interrupt. Two full control periods are 122.07 µs at 16,384 Hz (C28346) and 125 µs at 16,000 Hz (C28388), but the actual interval from strobe setup to capture enable depends on the interrupt phase at setup. Writing `LockEn=0` cancels a pending arm.
+**C28346 and C28388 — `LockEn` on C28346, and on C28388 axis A, in firmware 5.3.0 and later.** After `LockEn` transitions to `1` and the firmware configures the strobe, the second control interrupt after setup discards pending edges, starts the elapsed-cycle timer, and enables capture, in that order. The first edge after the capture gate opens is eligible, even if it arrives before the following interrupt. Two full control periods are 122.07 µs at 16,384 Hz (C28346) and 125 µs at 16,000 Hz (C28388), but the actual interval from strobe setup to capture enable depends on the interrupt phase at setup. Writing `LockEn=0` cancels a pending arm.
 
 ### Capture pipeline
 

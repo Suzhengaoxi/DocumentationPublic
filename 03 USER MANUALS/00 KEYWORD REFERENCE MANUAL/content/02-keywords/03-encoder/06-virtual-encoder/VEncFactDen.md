@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-10-09'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # VEncFactDen
 
@@ -39,7 +39,7 @@ $$\text{Tracking reference} = \text{Source} \cdot \frac{\text{VEncFact}}{\text{V
 
 The firmware keeps a precomputed `1 / VEncFactDen` for the per-cycle tracking calculation, updated whenever the scaling factor is written. The default `VEncFactDen = 65536` (with `VEncFact = 65536`) gives unity scaling and matches the fixed `/65536` factor used by older firmware.
 
-In firmware containing [Firmware-Main #1103](https://github.com/akribis-agito/Firmware-Main/issues/1103), writing `VEncFactDen` while `VEncOn=1` restarts tracking at the new reference instead of replaying the reference change as a pulse burst. The source variable itself is unchanged. See [VEncOn](VEncOn.md) for source-step handling and motor-on protection.
+In firmware 5.3.0 and later, writing `VEncFactDen` while `VEncOn=1` restarts tracking at the new reference instead of replaying the reference change as a pulse burst. The source variable itself is unchanged. See [VEncOn](VEncOn.md) for source-step handling and motor-on protection.
 
 ## Examples
 

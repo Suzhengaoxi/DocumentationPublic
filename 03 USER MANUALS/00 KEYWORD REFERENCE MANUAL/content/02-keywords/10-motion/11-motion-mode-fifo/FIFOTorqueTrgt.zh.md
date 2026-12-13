@@ -38,4 +38,4 @@ language: zh-CN
 
 读取 `FIFOTorqueTrgt` 可查看该轴 EtherCAT FIFO 跟踪状态中的当前转矩目标。该值为 32 位有符号整数。EtherCAT 主站后续的周期更新可能会覆盖从终端输入的值。初始化 FIFO 时也会从接收到的周期数据重新载入转矩目标。[InitFifoParams](InitFifoParams.zh.md)
 
-在包含固件 PR #2680 的版本上，`AFIFOTorqueTrgt` 和 `AFIFOTorqTrgt` 读取 A 轴的同一目标。对于从控制器 About 列表选择关键字的工具，请使用正式名称 `FIFOTorqueTrgt`。其 CAN 编号为 897。 [固件 PR #2680](https://github.com/akribis-agito/Firmware-Main/pull/2680)
+在固件 5.3.0 及更高版本上，`AFIFOTorqueTrgt` 和 `AFIFOTorqTrgt` 读取 A 轴的同一目标。对于从控制器 About 列表选择关键字的工具，请使用正式名称 `FIFOTorqueTrgt`。其 CAN 编号为 897。

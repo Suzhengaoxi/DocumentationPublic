@@ -1,7 +1,7 @@
 ---
 summary: History arrays storing the before-map feedback position of each logged digital event, on Central-i masters built with the lock FIFO.
-last_updated: '2026-10-21'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # LockBMapTable/LockBMapTabB
 
@@ -17,7 +17,7 @@ A full remote FIFO drops new captures while retained positions continue draining
 
 Both arrays are read-only, per axis and not saved to flash.
 
-**Availability:** AGM800 and AGM800-EC Central-i master firmware built with `CFG_CI_LOCK_FIFO = 1` (enabled by default starting with firmware 5.3.0-rc6), and their matching PC simulations. A build with the switch disabled, or a C2000/C28388 master build, leaves CAN codes 958 and 959 as placeholders; reading them returns an error. FIFO operation is negotiated separately with each remote; a remote without FIFO support keeps the single-latch capture path.
+**Availability:** AGM800 and AGM800-EC Central-i master firmware built with `CFG_CI_LOCK_FIFO = 1` (enabled by default starting with firmware 5.3.0), and their matching PC simulations. A build with the switch disabled, or a C2000/C28388 master build, leaves CAN codes 958 and 959 as placeholders; reading them returns an error. FIFO operation is negotiated separately with each remote; a remote without FIFO support keeps the single-latch capture path.
 
 ## How it works
 

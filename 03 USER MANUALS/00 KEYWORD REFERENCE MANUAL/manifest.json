@@ -111,13 +111,13 @@
     {
       "path": "02-keywords/01-system/01-status/Identity.md",
       "keyword": "Identity",
-      "last_updated": "2026-11-01",
-      "doc_revision": "2026.11",
-      "sha256": "e3abca63413bf551bf92d6b63e7bf4444dfe1c4af958d203979373a4799a3c32",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "1adcfdf63ff870c7a8bde414f4a91b8e90a7f440379ebaa11dc94614f357e83f",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/01-system/01-status/Identity.zh.md",
-          "sha256": "c9cb0f24b612d157df313083f27d2ea3432d2503127264f2dedf7f3806bb8b22"
+          "sha256": "0a31060e729b2215e1c3103c79411507dca237d4ef3555c58096c53ff0fc8898"
         }
       }
     },
@@ -501,13 +501,13 @@
     {
       "path": "02-keywords/01-system/04-communication/EthernetPort.md",
       "keyword": "EthernetPort",
-      "last_updated": "2026-11-01",
-      "doc_revision": "2026.11",
-      "sha256": "1364f86675e67496566816c7fd56e5e58c0ad7e3fd96a83d49e7497535542a55",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "321bc71a5399e4da8a966dffee8c819f774385763622133945966b333e7241cc",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/01-system/04-communication/EthernetPort.zh.md",
-          "sha256": "7764f688c60712dfe49b3245eb66a046b34048ffe248188e7d4999e3e3f73da0"
+          "sha256": "ffa6ba37424f8f5a7e4c01ea428269123877188edc69abec62fd81dcfc6688cc"
         }
       }
     },
@@ -1008,39 +1008,39 @@
     {
       "path": "02-keywords/02-motor-and-amplifier/MagneticPitch.md",
       "keyword": "MagneticPitch",
-      "last_updated": "2026-11-28",
-      "doc_revision": "2026.11",
-      "sha256": "3f151411bfc22628c67ee6cccc9eebac5d565f4bd6c0440c618c054394902057",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "f83c430cb803cea0a21262ce4c650ee96266cf1d1ec855d97d979f45d2d144d1",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/02-motor-and-amplifier/MagneticPitch.zh.md",
-          "sha256": "3da0b8193aed802fa35a8e2947ea9450e9b9b6b8c125228dd104e6d53ec8055e"
+          "sha256": "89d70b6fed4672b8fb26d7ff84f6b6dc0c2062367260fd2d98c6721b05218512"
         }
       }
     },
     {
       "path": "02-keywords/02-motor-and-amplifier/MotForceConst.md",
       "keyword": "MotForceConst",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-13",
       "doc_revision": "2026.12",
-      "sha256": "e87fbd6fb42470ce889f536edb6f0ecd0b1542b9f947e5fe292fa50584e7f1be",
+      "sha256": "8b22738d97fd420c54c00bf1b1f57a276facc80cdd5d5296c93d5503b8317b9b",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/02-motor-and-amplifier/MotForceConst.zh.md",
-          "sha256": "5c8b287c347e5117dd75447103458826517ddb37b08dc2d73f87a5579f5ff667"
+          "sha256": "ca7ed51340029c9926251f490858bd996157af1131008e3d4f65774bb0ad16cc"
         }
       }
     },
     {
       "path": "02-keywords/02-motor-and-amplifier/MotTorqConst.md",
       "keyword": "MotTorqConst",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-13",
       "doc_revision": "2026.12",
-      "sha256": "f031e770b3a52d4f2dfa2db1c23a3f762860e7c99f52d122d7c9a7c423bf8a55",
+      "sha256": "e61734a09bbabb1b651647b9e8f14282e1dd9685e4788a2a57894522de688eda",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/02-motor-and-amplifier/MotTorqConst.zh.md",
-          "sha256": "d5909b02a2a234cd68c5af470a6a97721d12b310910d6d1a6383c5e6f3936121"
+          "sha256": "12e1327ef7ae4e61276298b1212f63e128229c59e99b283d420d88272a14c4a8"
         }
       }
     },
@@ -1190,26 +1190,26 @@
     {
       "path": "02-keywords/03-encoder/01-general-settings/EncAbsOff-AuxEncAbsOff.md",
       "keyword": "EncAbsOff-AuxEncAbsOff",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "e96f1ed85ab911433518aa797895340445383cd91ae48a75aa424c778d78cfc1",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "bdab7e5106a305c91be9ae0c5e2455bf44f5f8da89f7fe857d7b95598c3cc58e",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/01-general-settings/EncAbsOff-AuxEncAbsOff.zh.md",
-          "sha256": "3f0d44a84d7ced9c2407cf90e9bf3eb1777d1f44d7474cc6363c16cc178012d3"
+          "sha256": "abe66e7aa4f3542401a9c86309d774d29d54cfe86c7f1bc998db12726ee945e1"
         }
       }
     },
     {
       "path": "02-keywords/03-encoder/01-general-settings/EncAbsVal-AuxEncAbsVal.md",
       "keyword": "EncAbsVal-AuxEncAbsVal",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "3406e04bc32b9867252a0dda1c40aaed8fdf8b0217533be57a7e965b42ec0964",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "6e0a0065134b0d65715f37ce1322207a16e57abe97401c64b9875fba19bad4cc",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/01-general-settings/EncAbsVal-AuxEncAbsVal.zh.md",
-          "sha256": "e6ff7e4e746af8d6c42881ef39d621247d7f30247fa29086c56d7776edb6a2a2"
+          "sha256": "951f6aa77f52d33c9c4f48439007de78227b1dd9f2817cd7cdca4d84476bfa95"
         }
       }
     },
@@ -1255,13 +1255,13 @@
     {
       "path": "02-keywords/03-encoder/01-general-settings/EncStatReg.md",
       "keyword": "EncStatReg",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "6ee3a373257819218a04059d4c816b0f1119fda1d97edbdbb377c7e2bcfc86c4",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "061f62303c15b091e0f2680356b85e93940663e2d3cb818fc81e7c6074398b32",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/01-general-settings/EncStatReg.zh.md",
-          "sha256": "f9506d484e77e33455e40f408b06141bcb7a7ae2b3daaf464eb6040b6a64a1ca"
+          "sha256": "03782645384a068e7fd0bcc327e5f84a89a516a8294ee085cb01fde74ecdfbb2"
         }
       }
     },
@@ -1294,13 +1294,13 @@
     {
       "path": "02-keywords/03-encoder/01-general-settings/SinCosSetup-AuxSinCosSet.md",
       "keyword": "SinCosSetup-AuxSinCosSet",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "157a1bb970c70b83d39e0fffc8258d251708ebf59b13c4e8e82c6daee9b8465f",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "004fed169626354b3d166e519722583bd19b99035ba8af0f71dbdea398fefe68",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/01-general-settings/SinCosSetup-AuxSinCosSet.zh.md",
-          "sha256": "742f40ccbd2e50109b67ccb4089f8730144c4488ff672071fdd7e4c284680f05"
+          "sha256": "1e5d327d2f31999f1fb15389c913d66110cdfc5f6a2d15ca1e70bdc1de1b80b0"
         }
       }
     },
@@ -1385,13 +1385,13 @@
     {
       "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockBMapTable-LockBMapTabB.md",
       "keyword": "LockBMapTable-LockBMapTabB",
-      "last_updated": "2026-10-21",
-      "doc_revision": "2026.11",
-      "sha256": "d668aee371f7cf866c5c1d75401794b9f270af8b8746635a43d4c54cbd7554f1",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "1508bcfdb50a9ee4d124f22f42aa69237fba3d69ef0c589da63515c9751abf9c",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockBMapTable-LockBMapTabB.zh.md",
-          "sha256": "721266c8fd90b97da396b497b81fa3a6073c6e13f1bd76c5ea2db6e2f0a2a67b"
+          "sha256": "17337959ac4985ef5f1292b5c6796a56743255d05b4aa9b6c2ec97a5d04e0382"
         }
       }
     },
@@ -1411,13 +1411,13 @@
     {
       "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockEn-AuxLockEn.md",
       "keyword": "LockEn-AuxLockEn",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-13",
       "doc_revision": "2026.12",
-      "sha256": "d1cec0b835737907cb6acd53eab7d85d343a326f18462c8ae34b940ebc5c5357",
+      "sha256": "257967629f1f27ba9fb24635fb0d19196895304a5e313b81f14d5bfb69fe6f23",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockEn-AuxLockEn.zh.md",
-          "sha256": "ed827ade20d71dec30e83fdbe5e76b1464b297b451d91ad18bee2c9a91a4879f"
+          "sha256": "9c0d5cdbf858cdc0c7f96618b370f4d4a6835c4ef92eeaa69d66f5ef3d94e403"
         }
       }
     },
@@ -1476,39 +1476,39 @@
     {
       "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockLost.md",
       "keyword": "LockLost",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "3da5b30898c0468f85ea0296aa5aaeecccff2fcafa527e091b41e95292a7e94d",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "932c52e36fa8b22e280ffb9e460a5d6fee1ad603ed854902a7e71cd273eefd62",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockLost.zh.md",
-          "sha256": "25fa2d10b21406e81e0d4011ba1eeb95cb15926b6deaff8a8a1d046587ac4362"
+          "sha256": "b75bdd783719ac5ef01f464c4edde25a0af0b2f943b68f5bc2c7347cdfc83ccb"
         }
       }
     },
     {
       "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockSrc-AuxLockSrc.md",
       "keyword": "LockSrc-AuxLockSrc",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "ac2a66874e74954147ed1646b683fb37096bb37b8f7335e05333ad5af28c3533",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "bcd55ea21c13b363cc843502c90ad0017354e3a7361b62f118fadf22dd54f9c7",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockSrc-AuxLockSrc.zh.md",
-          "sha256": "2107a4e76523025285fa7775792c7ed105d316ff3dfffd45f4a4db458216ac77"
+          "sha256": "360e734135dbd30ee026d2b0484599d74df92510cc9cd79d980bae1eb1c764e3"
         }
       }
     },
     {
       "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockTimeTable-LockTimeTabB.md",
       "keyword": "LockTimeTable-LockTimeTabB",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-13",
       "doc_revision": "2026.12",
-      "sha256": "6eea3684ce57484467251204531e4d7f2762481f9b809dcd8b26d96946303fbb",
+      "sha256": "41e23bb374072684ad9b528bccd5dbd47b870ddaa424a3bab7da59122a7894db",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/03-event-based-feedback-logging/LockTimeTable-LockTimeTabB.zh.md",
-          "sha256": "0c5516d6249036ed0fc5c44bf000b94871b151a12b28c10e443ce3b3b22aa972"
+          "sha256": "f56d4b25d66e0ecaeb999934bd26875596cd4875697d462625c66e519fb0328e"
         }
       }
     },
@@ -1634,11 +1634,11 @@
       "keyword": "EmulRat",
       "last_updated": "2026-12-13",
       "doc_revision": "2026.12",
-      "sha256": "dd1c6fcdf643937db0421b9817cdb6c7a94518c459a866e0ff5ffc7349eba576",
+      "sha256": "b3d0e9fa90bb756a702154fddddc917df86b4d29cf908a25916e814181bb5f0f",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/05-encoder-emulation/EmulRat.zh.md",
-          "sha256": "66f09106921a18c8422001d28a21b7d4f3e4c85acd4453f2cd5d5edb41e6230d"
+          "sha256": "acd500f19cf2c6fc80ef0f612b49ead1f03437b17701f69ebc0c5e2ada9cc611"
         }
       }
     },
@@ -1671,39 +1671,39 @@
     {
       "path": "02-keywords/03-encoder/06-virtual-encoder/VEncFact.md",
       "keyword": "VEncFact",
-      "last_updated": "2026-10-09",
-      "doc_revision": "2026.11",
-      "sha256": "a3af2b4590535b4496d12548d4e2c3f3c251cb3880aa48a90ccf0799fa3759d9",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "5560882ec20f4e7bbb9f9ae77850e94fcb25ec73980c27848a5a5ab03fd250e7",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/06-virtual-encoder/VEncFact.zh.md",
-          "sha256": "e74c7fabfa52ab5e14bdbbac14181b8750a8dacdf1c072b9e6c36602ba32f4e3"
+          "sha256": "2ae7870915c9d381e3dbc2d16c86d7ba904b6ed12b40c48a26058003f470937c"
         }
       }
     },
     {
       "path": "02-keywords/03-encoder/06-virtual-encoder/VEncFactDen.md",
       "keyword": "VEncFactDen",
-      "last_updated": "2026-10-09",
-      "doc_revision": "2026.11",
-      "sha256": "264387143f8556009fca59efdf54deeb85b6258abb9767617ae5bde521e19ae2",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "3f9106a5ae2d2adb2bd3a49d78eeb722136274bce477bb312d6d229750a5cf89",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/06-virtual-encoder/VEncFactDen.zh.md",
-          "sha256": "072227d9a87fda335be07bbf59ec059ba13b271b94e3e73de626c6d051d52b77"
+          "sha256": "9bf343d0c1d553c59b659231e1d53cb2bee181a42df9781ef0e33b4e469cdb09"
         }
       }
     },
     {
       "path": "02-keywords/03-encoder/06-virtual-encoder/VEncModRev.md",
       "keyword": "VEncModRev",
-      "last_updated": "2026-10-09",
-      "doc_revision": "2026.11",
-      "sha256": "1569e19911530d214bfe1e51fcedc1f35e053cbf3f7d17e965c44e19ce7305c8",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "8e5518e35c02c44dad2040b2b25ba9f383cd8c4fcc8f7015dc7911f56d75ad58",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/06-virtual-encoder/VEncModRev.zh.md",
-          "sha256": "4ec872cc3aa0986f4b273c2edfa7271e86b8eee9774a5c985944d9c584a9f3cc"
+          "sha256": "89263ffa4d06ea1a865db0fafc0e1826d1de159dcd8df0a5f4eade0d8fcc22b5"
         }
       }
     },
@@ -1712,24 +1712,24 @@
       "keyword": "VEncOn",
       "last_updated": "2026-12-13",
       "doc_revision": "2026.12",
-      "sha256": "7ec6d02b476a1c1325a1c0eb6bd1d6d1365940d04e44ac93f49d2077cf79a517",
+      "sha256": "f4a82a090018e67e3e2588867c786065e00341ed36a02726faef6e0fc7e229e4",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/06-virtual-encoder/VEncOn.zh.md",
-          "sha256": "bd714a3851e97754b21888c23ea813cb97d0d1351c8bd1e5090b3337e570edf4"
+          "sha256": "6fa53e9529f59835005a6f6e95935df5c05a7d533e1cdbac307542426681806c"
         }
       }
     },
     {
       "path": "02-keywords/03-encoder/06-virtual-encoder/VEncSrc.md",
       "keyword": "VEncSrc",
-      "last_updated": "2026-10-09",
-      "doc_revision": "2026.11",
-      "sha256": "0f52969b5d974e8860f7ddd3d81b0d9cf53c9e34b341227a66823c0ef0d1f3be",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "9bf72105b1100942d4a0d03d47267cb4fedc39d41b1adaf021cbc6d832b250ee",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/06-virtual-encoder/VEncSrc.zh.md",
-          "sha256": "9a60cfb847642206d1390d9aba82882a7830ba024422290d3904b107e38538ca"
+          "sha256": "7f76179107eb8220908c8c2a2006e36dc0185366deb143d31d930b573524ee43"
         }
       }
     },
@@ -1749,13 +1749,13 @@
     {
       "path": "02-keywords/03-encoder/06-virtual-encoder/VEncValue.md",
       "keyword": "VEncValue",
-      "last_updated": "2026-10-11",
-      "doc_revision": "2026.11",
-      "sha256": "aaf07b64515f7ec7b50ca5db8a22a96198ba4997e388c93a070f6a020188a236",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "eba4478efb7689681ce8cc32cd98cb2d0acc39e9648e29725cc39242a037d93b",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/06-virtual-encoder/VEncValue.zh.md",
-          "sha256": "a750a3cd577568f44d4923018791a5723424a82ebbfa81a5da9a8cb0c513f933"
+          "sha256": "2c1c55fa0022362ff979751880a71fc2220cabae6651727958bec9ef91e25c8e"
         }
       }
     },
@@ -1775,13 +1775,13 @@
     {
       "path": "02-keywords/03-encoder/07-absolute-encoder/EncAbsErrTime.md",
       "keyword": "EncAbsErrTime",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "03b00e79edd50d852fb9119fa7d296d641b9ac22e39309bb7a77d5227a11ac56",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "c69ac9953a2e095b0c06d263824452c032e7f9ceeabc9a1ba8d5864191196280",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/07-absolute-encoder/EncAbsErrTime.zh.md",
-          "sha256": "9a5607f1108993baf002c9c712c216d21340c6c2bb7040b9b10988d3f722579c"
+          "sha256": "f4b5cd897aa6a1280adf6ddac355842693524122bfc0858ae6cf6954a2b87a73"
         }
       }
     },
@@ -2542,13 +2542,13 @@
     {
       "path": "02-keywords/06-protections/02-current-and-voltage/MaxPWM.md",
       "keyword": "MaxPWM",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "54220760696397b8aac1128e971d3243de3fc3f78f3d57a5ff3cc57b3919c4be",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "52489a4c56f44f2658af7c898d66c75c11f425a9ff7c8b29836e893978fcd098",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/06-protections/02-current-and-voltage/MaxPWM.zh.md",
-          "sha256": "7d0661320359697b1d571cc7fa4b0f624d353199678914a54975d68a9fa928e7"
+          "sha256": "b1a902c1b0177d31ed5140371ef137ad445ad8dc246adb8c5de11dc94cac05c5"
         }
       }
     },
@@ -4570,13 +4570,13 @@
     {
       "path": "02-keywords/09-current-and-voltage/03-current-compensation/DTCompGain.md",
       "keyword": "DTCompGain",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "d51e3946e5d31da833573a0d85f1f0cb86ce33ffca20d3c0515e1d9e1df945fe",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "e80adb10ecebd52e36f08bba0460d366aaa36015494f55a92803676a169777ad",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/09-current-and-voltage/03-current-compensation/DTCompGain.zh.md",
-          "sha256": "7d507546f58802d43a48306fe23983c88c674f5af0226097d81636598eb1f0ff"
+          "sha256": "a64747aeffae7463742ce212ef0ce314d5adf343b6e46fc6996724d36774e40b"
         }
       }
     },
@@ -4596,13 +4596,13 @@
     {
       "path": "02-keywords/09-current-and-voltage/03-current-compensation/FieldWeakEn.md",
       "keyword": "FieldWeakEn",
-      "last_updated": "2026-11-28",
-      "doc_revision": "2026.11",
-      "sha256": "359a10133b3bbf07d75d106be53a4ee786ff12abdb10bbacba571c01074084a6",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "c23068eba0da0bcfa321bc04ac90f4e3008eb1579862d21c65ceed944748c44a",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/09-current-and-voltage/03-current-compensation/FieldWeakEn.zh.md",
-          "sha256": "bc30aa9d0598760994ae282acfe1702399dcd81124c7f6b9686a04f49463dcea"
+          "sha256": "ce38d68c9e15e4698c132446ee91087335d152289433c5d440e1cc1ee96ce480"
         }
       }
     },
@@ -4986,13 +4986,13 @@
     {
       "path": "02-keywords/10-motion/01-kinematics-status/PosRef.md",
       "keyword": "PosRef",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "74a6f86ffb2b3d5b9f03b14addca6a0ae65b28e57209fedc01aa0ab0b89f4504",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "55886d1296bd192253f47fc67864e3fc464a84fd172fd735c65a00b029377be4",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/10-motion/01-kinematics-status/PosRef.zh.md",
-          "sha256": "21089df388ebce785067c62a9a0a321d2dd6bdb6a3b975440df977a4a8bd3fa3"
+          "sha256": "14a6c2f306643666b874ccf0b94ed75994d770562428208ae5869359ccd2be28"
         }
       }
     },
@@ -5688,13 +5688,13 @@
     {
       "path": "02-keywords/10-motion/06-motion-mode-pulse-and-direction-pd/PDEncDir.md",
       "keyword": "PDEncDir",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "095c41003a8f21c579db34572ffc0eaa4227d9235c06b49d14b17d784dc92a94",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "99df7448a80bd478d3b5addf57be7892bd4055bb71266f9d74614437bec71386",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/10-motion/06-motion-mode-pulse-and-direction-pd/PDEncDir.zh.md",
-          "sha256": "43aa0240f26487ac02a2c5e9c11738e4946031c805e149bc018ae5818cab43f7"
+          "sha256": "a8a704c33ce1f11ac8fc7670109b693f1c9f2d8441bd96010c11d161aa549397"
         }
       }
     },
@@ -5883,13 +5883,13 @@
     {
       "path": "02-keywords/10-motion/07-motion-mode-gear-motion/MasterFactDen.md",
       "keyword": "MasterFactDen",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "2855c9a662cba08d5e9b9fe0e7492a8e6f15a4d1b7f0a666aae0840c60fc2e92",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "d6f7e53cbdaa65c11cd8d21d8b88cffc636e961bb99df5ed0e6d69e91fe8ce7a",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/10-motion/07-motion-mode-gear-motion/MasterFactDen.zh.md",
-          "sha256": "306209558569741ee0f64e1889b2822b728e3e56ea1653299ae6e998df10e87c"
+          "sha256": "2da1910d2408bbc527161c91e1ce6b8ee79038194c50cd174bac81fb90a07d1d"
         }
       }
     },
@@ -5909,13 +5909,13 @@
     {
       "path": "02-keywords/10-motion/07-motion-mode-gear-motion/MasterModRev.md",
       "keyword": "MasterModRev",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "9ea90ee5d0a58436d4185796cd422cc54f06bd2d46f54e6801fe332fbc640ba8",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "3915fd81aa66b468b50e6263373beb18c17448f8c1d8518d84149b02bafed0a2",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/10-motion/07-motion-mode-gear-motion/MasterModRev.zh.md",
-          "sha256": "88b4371b54f153126574fa8586545e6097d5f5b04840166dc7fccee0b326349d"
+          "sha256": "7ec9bc5dcd42569db30b9374bc9428f30c0a3736d5412d318754ee7e65e765d1"
         }
       }
     },
@@ -7144,13 +7144,13 @@
     {
       "path": "02-keywords/10-motion/11-motion-mode-fifo/FIFOTorqueTrgt.md",
       "keyword": "FIFOTorqueTrgt",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "d6c2b397b330649c3073bafa3a10e711c0d30394e494cf8d5e36df0083b3e068",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "fa85b5006509da37f58f5c7bce95d84701eac6a23cff8f2bf8a7d8fd2c6f8916",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/10-motion/11-motion-mode-fifo/FIFOTorqueTrgt.zh.md",
-          "sha256": "93ade276ff9f51f781872c5db2045915a6632488f22675a761df011d42394a60"
+          "sha256": "1e3b1ccda29d7b4c41fbd7eaab07d2725f46047eb28c3f14e65bf4ccc85fd5d5"
         }
       }
     },
@@ -7183,13 +7183,13 @@
     {
       "path": "02-keywords/10-motion/11-motion-mode-fifo/InitFifoParams.md",
       "keyword": "InitFifoParams",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "68127bfbc1145d86c21b170961e4b20189b9b5339f0e8b4f9b5f9ba09e909424",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "cf312219773cef0e9d77e36f34b6acb2726e098d45ac5cf3e400168efc741f76",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/10-motion/11-motion-mode-fifo/InitFifoParams.zh.md",
-          "sha256": "d008b5ffa0575401c4697fe0bbab07d060a09a3f8d751c5407f7ee3ba3371901"
+          "sha256": "604d1b170a49054a12ab645189783bd83bdb33182379a656d43f575a2e7b591e"
         }
       }
     },
@@ -7781,26 +7781,26 @@
     {
       "path": "02-keywords/11-control-tuning/03-position-control/PosFiltDef.md",
       "keyword": "PosFiltDef",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "79ce19d10c81406df176b5be2f4cd683f48c263638fca49d019d85edcb442c4e",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "34f33ec6d5a5c0a45486c808b89eee1a6eb4964047a292876a26db0f1b3eebfe",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/11-control-tuning/03-position-control/PosFiltDef.zh.md",
-          "sha256": "474be36bbae18c4dafcc8b14dc2e2af500a11029ee4c39d0f734a1e71aa5a4f8"
+          "sha256": "788d3b9eb55d3c35f843925c1cb577f2db4ec0b34e889cb03210af21aca7752a"
         }
       }
     },
     {
       "path": "02-keywords/11-control-tuning/03-position-control/PosFiltOn.md",
       "keyword": "PosFiltOn",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "8a90ae7774f6fe2c616f0ab723c715e307ef7b0b1493d87aef6e04106c8db228",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "3cc089b0da2dce4a095452dbad4a3819c79718715d214bd3fa87db2010ceded3",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/11-control-tuning/03-position-control/PosFiltOn.zh.md",
-          "sha256": "56bc336b82bc1ee6c2c62e02f982a6d315a1c6ae848dad6582887b321b137edb"
+          "sha256": "f579e111bd08fa0aa1e80cbfff2a6b1afebc9f5919b19cf312ecfd507d7dd512"
         }
       }
     },
@@ -7989,13 +7989,13 @@
     {
       "path": "02-keywords/11-control-tuning/05-feedforwards/CurrFFWValues.md",
       "keyword": "CurrFFWValues",
-      "last_updated": "2026-11-28",
-      "doc_revision": "2026.11",
-      "sha256": "8f189156751e7b22a4e4ff6bfe96ae02accdf4a1f888e198f5149e4825f17c52",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "bc3d5ebe9f552cc1967952ff93d42d34f22f1f2cd0b585bf5b78fe5a80a616f0",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/11-control-tuning/05-feedforwards/CurrFFWValues.zh.md",
-          "sha256": "b7c8b379f0d9a053eae43a0724a45dd5c258b5e00acf239b40319c2f202fcf3e"
+          "sha256": "5b2e42639e46cec691a0499c3c91b945def96fee94f9da519a6cf3cfde5c02e5"
         }
       }
     },
@@ -8327,13 +8327,13 @@
     {
       "path": "02-keywords/11-control-tuning/08-input-shaping/ShapingFreq.md",
       "keyword": "ShapingFreq",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "f91e91f1c16eddfe8e84c666d57446f32b9107bf06fe44b854308a710a3ccbfc",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "7e0a61fca7ed1115d654507770e727d21f35d09f978fad2f8e7d05b5e01c37f7",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/11-control-tuning/08-input-shaping/ShapingFreq.zh.md",
-          "sha256": "a0a192622ce4fffca710886833f29691935b6f28739b9bcd7c6781faf696813b"
+          "sha256": "327bbc0668f62e8941123232d12eecd6364894e7f494905581eded5255e34ca0"
         }
       }
     },
@@ -9146,13 +9146,13 @@
     {
       "path": "02-keywords/14-identification/CalcIden.md",
       "keyword": "CalcIden",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "c9b415855261659e7acff0fdf52ff906619fe73340377478501e5c9154f08dd6",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "3b8ae9f8b4ca89f81a1b921350f9ff5660e8bbf8ce0d32a39a3b8686eee1d75d",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/14-identification/CalcIden.zh.md",
-          "sha256": "ed8330547fe62e0845c3dd3e4420dcca8e1f3de0cb7839dfb08801be9041d7ba"
+          "sha256": "bfd13b52999ed6cfd447c55f10ba57c432f132246b33df5041775047c1980b83"
         }
       }
     },
@@ -10550,26 +10550,26 @@
     {
       "path": "02-keywords/18-event-generation/EventPulseRes.md",
       "keyword": "EventPulseRes",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "aba2a6321198ad520991e491321b81b52a74715be162e4c290a930133a9256b1",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "bf12fd14e5d699d83c28f2abc3cc569a2c0a9dc54bd5eb7440e110e79eaff281",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/18-event-generation/EventPulseRes.zh.md",
-          "sha256": "d3fb3831dc98849467911cd5ad13bdc832c91cba997dfbb617e4722f4bc5dfe0"
+          "sha256": "a2c97bea1fbb9d01ebbee6d9ec6e8c477c6c9c2f970a42dadbdc0f19224a203d"
         }
       }
     },
     {
       "path": "02-keywords/18-event-generation/EventPulseWid.md",
       "keyword": "EventPulseWid",
-      "last_updated": "2026-11-28",
-      "doc_revision": "2026.11",
-      "sha256": "5fc0b5d968f49130b031220f04cee25a915e7f5b6372e617a854a6e83e9db25d",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "879ad4e8813145c09dfc752f74cd8e91e6c9188eb38771a81e208bddda108ea7",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/18-event-generation/EventPulseWid.zh.md",
-          "sha256": "d13557cf49da9030ad70a2c0cfbc3e2bd4a0270cc65fe478187abf9ebc68ec74"
+          "sha256": "7323cca45ed78744051fca2f1829fb0f828e8b042ec598b2c289d7e69c980ed3"
         }
       }
     },
@@ -10693,13 +10693,13 @@
     {
       "path": "02-keywords/18-event-generation/EventTableSel.md",
       "keyword": "EventTableSel",
-      "last_updated": "2026-11-01",
-      "doc_revision": "2026.11",
-      "sha256": "b2b44fa17393c9c3ad96ce6f3389fc688603f21effef1f1f7330891fccd7e998",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "2fd64359d1818ad85eb212e9f791d3b2d801c4a4cb7d39644f2bf04bf9017c45",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/18-event-generation/EventTableSel.zh.md",
-          "sha256": "317e4c175fb63003f4d4c596d73ec0b7d44a72688514825b5710ef9aca0fdfc9"
+          "sha256": "4b0fb86967000fbae338a0d978a585ad68311bff3d95c18b0936b56a9e0a6b7c"
         }
       }
     },
@@ -10719,13 +10719,13 @@
     {
       "path": "02-keywords/18-event-generation/EventTableWid.md",
       "keyword": "EventTableWid",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "cf29770917387c327b38e50b275f39c5d4d24ed8fef96fb8060437e23eaa3f7d",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "a5288f07acfb6d2afb5323bd18167f69f7052133de8c65d8830d663478bcd121",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/18-event-generation/EventTableWid.zh.md",
-          "sha256": "4bc6f67991de7d0d34991ebdd9b026c5e544bf20ced7a121d099c9d63abe3b8a"
+          "sha256": "5a89273bd1268bbebf0df0b1ca7cffaf80b3c45d7a7db2f54075bfd40bad0601"
         }
       }
     },
@@ -10745,13 +10745,13 @@
     {
       "path": "02-keywords/18-event-generation/EventType.md",
       "keyword": "EventType",
-      "last_updated": "2026-11-29",
-      "doc_revision": "2026.11",
-      "sha256": "ad8f4b454d016642d8c8c0d662dd219a9af541a9d84faa8688085446c646b59a",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "e114abc1a79e389c7025ee6cb11d293788910ec1eb911ce68c020c67b69e697e",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/18-event-generation/EventType.zh.md",
-          "sha256": "00ea4e871ed5d79e306fe56c3c689a8c81511dfcbc3394c55cdabf4eb759bfde"
+          "sha256": "61328d86de4c8bf7f344e6bdad74d9e66b00378417e29f37ebf8fc446d7c6d7b"
         }
       }
     },
@@ -10901,13 +10901,13 @@
     {
       "path": "02-keywords/19-data-recording/RecDataA-RecDataB.md",
       "keyword": "RecDataA-RecDataB",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "a69520f4599f389638a3bd739992e75d6cdb8d14a94b75b13d127707ef84e105",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "369484dd04d001d012159f6fb4a018229c1f4d9aa21e2a769b53589522de78f2",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/19-data-recording/RecDataA-RecDataB.zh.md",
-          "sha256": "c4829eaf9b49d05a4edf0530794e61abc5496a459c7c86d5b9262c4acfda4020"
+          "sha256": "fde0320290dc92dd586f97400f2cb315dd9dd12a34deede1039964d7a16c228a"
         }
       }
     },
@@ -11031,13 +11031,13 @@
     {
       "path": "02-keywords/19-data-recording/RecTrigPos.md",
       "keyword": "RecTrigPos",
-      "last_updated": "2026-11-23",
-      "doc_revision": "2026.11",
-      "sha256": "e580444d5dbf82df2cc80ee528ab9b367bf0e5096e9d7121129304c7f17adc39",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "4c466c2e8c2d4191a75e48b8c8d5cea5abf224e5150ac17f107593dcae06570d",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/19-data-recording/RecTrigPos.zh.md",
-          "sha256": "2f2f5b085055c937418af370bf9577f2dbc278feef15da227558c9c26970fd33"
+          "sha256": "438a23405dd8992e43f08b4839e79bc79b0c49c07e7b577a5d0519ef2b2e5b02"
         }
       }
     },
@@ -12188,130 +12188,130 @@
     {
       "path": "03-special-features/friction-compensation/00-overview.md",
       "keyword": "00-overview",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "2622d845cdff93021c13dbee7b193aba09213c079a4ae0712f88e8b5251c522c",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "0760d85edb29d50603e90a48594a6ffb42e487e44c1812d197859b7177e35152",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/00-overview.zh.md",
-          "sha256": "f3f84079406308d2b7db30811007f940bb2cdb118bc359a208d8468a7f4928a1"
+          "sha256": "38aa3139dbe542a1202450116da8824e7c8238ec826222629fdbf6f5be2f4f10"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricBrstlDmp.md",
       "keyword": "FricBrstlDmp",
-      "last_updated": "2026-11-01",
-      "doc_revision": "2026.11",
-      "sha256": "15ced2a198be3b13969509aa60f3876731edf6d0e67db412b24e2817d61be51a",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "9dc48bbd30c1935749de66e825eefcb0dabd2f173a9917b130f88ea6a37c93fd",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricBrstlDmp.zh.md",
-          "sha256": "c6bb1174fc5de32101a534c5965b2daae5416551c0d71e8b139b26271a3bd09e"
+          "sha256": "6fe778384de09dc6ca69873a4a9a70c18d84bc4c53ecf452cbdd0cb4ee1a2c21"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricBrstlStf.md",
       "keyword": "FricBrstlStf",
-      "last_updated": "2026-11-01",
-      "doc_revision": "2026.11",
-      "sha256": "d137b6b3e1783ebc0a710c8a42be3fe69afa614717c80f5ff9a6046af9e2ca02",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "891edebdc72d26172244addf76c3e4d04dba465fa6ae15ddf479733d4c2e7061",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricBrstlStf.zh.md",
-          "sha256": "0fb8b04acdb01ffb7688fb6bd322be84ac102b64b27827c620eea29a6b1b068b"
+          "sha256": "d4960ea7450a73612b6b96aefadb8c38fc518e69ccbdc2e2acc8d69f1ce153e9"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricINeg.md",
       "keyword": "FricINeg",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "a88af38937bd571463b30d2591ebb8a0a665afb3058aab2bf8d6891de231f343",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "60148085c385fdeb32f15bae6c2f1088fa4860a10b486148d915a305be45905a",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricINeg.zh.md",
-          "sha256": "76d0f3e6af3b4aeb27bee5d77a4c389cce7eb71680bb246a27a5001d0e2ff411"
+          "sha256": "3f44ac6b21f9cd9c4eabde777265792abc33b7ba929f7c6c20c37f700db8ce62"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricIPos.md",
       "keyword": "FricIPos",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "75db394206eaec718aa13bc2e5faa7d9085424f3891e67066c1569b58455ced3",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "070b8d129f3319ba7823f49c08187d19fc22f4a4a3177c59de502bc722b86d87",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricIPos.zh.md",
-          "sha256": "95b39696551fdccd713fc47617cbbae91ccb4ad3f6e41921a785edb444136dc2"
+          "sha256": "8ff22d79905ae19305926810f9844f280d3d2d77031082c1ee808dde25f189b3"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricIStatNeg.md",
       "keyword": "FricIStatNeg",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "66e146292e100764ea387517afc4170fc89d8c4363c86137a8004096efc15bb8",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "d24b4291c9eb0de37ddbd34b661ad63f152136137f3ec912c0e9c9a0f1d7e2fb",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricIStatNeg.zh.md",
-          "sha256": "9b352d01728aebfec9f86d6fbe72a25e8d45e7992f2130194847acf796d28e48"
+          "sha256": "2bccd84c083e1f75740f7da1905562f8ab52d3c6ec0355912927c8075a6c373b"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricIStatPos.md",
       "keyword": "FricIStatPos",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "c5409fcece425564638be02566369a2be0efe4de94cb40f32f0d68b9541dcaa9",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "cbd7c12b1cddb9150576bed1aa83afa90b9689264135d3d1a3c5459a2b8f3ce7",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricIStatPos.zh.md",
-          "sha256": "2f6f71c670036f5cf9e4b4c09e077b15842ca4c0d564b8bfe326120faa70d0da"
+          "sha256": "c9bd35e4164dea9364d98edabd97e7dfb9e6b79f5291e1346a7799066d71c00d"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricLim.md",
       "keyword": "FricLim",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "261e488c46f2103f988a8af6f592356a0f5ce0db62ba149ca3ff5287a3415377",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "4ea35ea7235557409d0e8947bffdadba8a46d17463992b1ab781d581393aba03",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricLim.zh.md",
-          "sha256": "5a3cba871b1e99bb3aa3b5d8d937f69c6efecc3212c387b7821be4be0519e38a"
+          "sha256": "25c68cf1f9549a6f173286cb5efba6a672d53185c31494028c7bf9b8eb00c1f8"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricMethod.md",
       "keyword": "FricMethod",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "1384e8b872f3ad411cc346098e3902ec431edf67d867d1255a2472d1abef5bc1",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "3fd48ee25380f1d39ea30cd4e6b004af574bcee63e6e1b1f8f0e63cdd38d4a74",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricMethod.zh.md",
-          "sha256": "69864332d9754d35bee04b3baf712da69a48bcb22212ad1b320f558c722e5edd"
+          "sha256": "7f72b632e3ab951cb703237d667777d224b44426f35f215c80c0e19b3ca18771"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricQSCHold.md",
       "keyword": "FricQSCHold",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "e36c69e664c4f3168b08498f1c95e83f72e633144ef64cd1c811346c2e17c5bb",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "8e2b9fbfb9d78f515968f6510a926157ce97ff56faf5e0a345fded694b3d5b6b",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricQSCHold.zh.md",
-          "sha256": "7853421a50c4eef675f29e2634137ccf9a125af975b5d517fc93765935272d9e"
+          "sha256": "2d611c657709a5e9d173533f83a23a2f90d57395d90982d3065731949a46118e"
         }
       }
     },
@@ -12344,52 +12344,52 @@
     {
       "path": "03-special-features/friction-compensation/FricVBandNeg.md",
       "keyword": "FricVBandNeg",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "b417747da3bbf862c515c5fb68c1a395ed9bed8800fbfc5344375300aa97e27d",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "6a6cea43a8a5a232dcffd19374f81936e489c37029b804e0c744976af5e5a114",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricVBandNeg.zh.md",
-          "sha256": "8a542dc15e7f4e3ba1d29d8f6e09dbe652a940ba45f499125f3af8f373bd7f77"
+          "sha256": "56e517d3ab800e5e3d5af13057e31fd111952c8c3bb4a82fb621af7f99718bfa"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricVBandPos.md",
       "keyword": "FricVBandPos",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "2289057bd3b1ca710933dfbdcedd5ed95e72eb702cd33560a7658f5bb39e321d",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "d16759f61ac75291b4c08e62e6204fe213873c444325776b3c0b15fb8396f8f2",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricVBandPos.zh.md",
-          "sha256": "40454e0c40f83dcdc06fc75f4928b557b4f38bec11ab24f29e74127e8c79f0a8"
+          "sha256": "705baa270f1ae55b045667373fd5f236bbcc4c861aedf93216782e8e31808c8b"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricVStribNeg.md",
       "keyword": "FricVStribNeg",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "9e11a88533a671a6ba1cabf91057d78f47ee86dcba8ae130f768144f0311fca4",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "9def3f9eaf5bf205517ab74bebe6b65a25ec283c1aa040b09d9d1e515afda0af",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricVStribNeg.zh.md",
-          "sha256": "c4cd32f9406b4da2653cef6c775f0f3207f7b085bec58fb2fcc806bf4da60a25"
+          "sha256": "f88fb3f7778359f82129ec0559a073b7db86e45472bdd5010b9cb2178d5d0a81"
         }
       }
     },
     {
       "path": "03-special-features/friction-compensation/FricVStribPos.md",
       "keyword": "FricVStribPos",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "f67c9441055a458825be59833cc071933768d0da520b117b845713fa96a3c0ae",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "cb94e53f89c45c5815826e71dce7b3f6ad2e25cfa56db1b729cea60681409095",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/friction-compensation/FricVStribPos.zh.md",
-          "sha256": "918bf77e4c48a8a3a685a703a920bacb71039fdc1aa182188242af92651041f2"
+          "sha256": "6a001c5e9ca4cf7227affc870d4ebd5cb554abfbd1080561ef0b0de3c6fba764"
         }
       }
     },
@@ -12617,13 +12617,13 @@
     {
       "path": "03-special-features/upm/UPMCalcCoeff.md",
       "keyword": "UPMCalcCoeff",
-      "last_updated": "2026-10-20",
-      "doc_revision": "2026.11",
-      "sha256": "22950773d9b615181695320aff56e6d0fa661d3a992daa60a73f9843d96d8a75",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "a1539c49cff475a5eec7e9fef8b9433bd809a52d6ec4e4e6d175e0a4209f9a13",
       "variants": {
         "zh-CN": {
           "path": "03-special-features/upm/UPMCalcCoeff.zh.md",
-          "sha256": "e3b0357b0047b2188916ec649a45a2eaa87570986939c60545087959b33aa5b5"
+          "sha256": "5a5cd5c091baf301b22490fc6306b8013966cf95b1983bc75163a7f8618782b2"
         }
       }
     },

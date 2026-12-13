@@ -1,6 +1,6 @@
 ---
 keyword: FricBrstlDmp
-summary: LuGre bristle damping (σ1), used by FricMethod 5 (renamed from FricSigma1).
+summary: LuGre bristle damping (σ1), used by FricMethod 5.
 availability:
 - ci-master
 can_code: 936
@@ -21,16 +21,16 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-01'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FricBrstlDmp
 
-LuGre bristle damping (σ1), used by FricMethod 5 (renamed from FricSigma1).
+LuGre bristle damping (σ1), used by FricMethod 5.
 
 ## Overview
 
-`FricBrstlDmp` is the LuGre model's bristle damping, σ1. Available on AGM800 and AGM800-EC (central-i v5). It replaces `FricSigma1` from 5.3.0-rc4 (same CAN code). Only method 5 (LuGre) uses it.
+`FricBrstlDmp` is the LuGre model's bristle damping, σ1. Available on AGM800 and AGM800-EC (central-i v5). Only method 5 (LuGre) uses it.
 
 ## How it works
 
@@ -43,7 +43,7 @@ $$
 
 where $g(v)$ is the Stribeck curve from [FricIPos](FricIPos.md)/[FricINeg](FricINeg.md), [FricIStatPos](FricIStatPos.md)/[FricIStatNeg](FricIStatNeg.md) and [FricVStribPos](FricVStribPos.md)/[FricVStribNeg](FricVStribNeg.md), σ0 is [FricBrstlStf](FricBrstlStf.md), σ1 is [FricBrstlDmp](FricBrstlDmp.md) and σ2 is [FricViscous](FricViscous.md).
 
-Damping smooths the bristle response; start at 0 and raise it only if the LuGre output rings near reversals. Values saved under 5.3.0-rc4 are not converted. After upgrading from rc4, re-enter the friction settings.
+Damping smooths the bristle response; start at 0 and raise it only if the LuGre output rings near reversals.
 
 ## Examples
 

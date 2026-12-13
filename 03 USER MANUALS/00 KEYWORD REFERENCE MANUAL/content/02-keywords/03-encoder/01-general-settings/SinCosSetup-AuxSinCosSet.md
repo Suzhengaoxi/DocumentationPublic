@@ -1,7 +1,7 @@
 ---
 summary: Parameter array configuring the SIN/COS encoder (gain, offsets, interpolation, index, error checks).
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # SinCosSetup/AuxSinCosSet
 
@@ -87,7 +87,7 @@ For example, `SinCosSetup[5]=12` gives a phase difference of 90 + (22.5/32) * 12
 
 ### [6] Interpolation resolution (SELRES)
 
-For the main encoder, one sine period produces $2^{16-\mathrm{SELRES}}$ counts. Firmware containing [#2650](https://github.com/akribis-agito/Firmware-Main/pull/2650) checks the integer code against the active interface.
+For the main encoder, one sine period produces $2^{16-\mathrm{SELRES}}$ counts. Firmware 5.3.0 and later checks the integer code against the active interface.
 
 | Main encoder interface | Accepted SELRES |
 |---|---|

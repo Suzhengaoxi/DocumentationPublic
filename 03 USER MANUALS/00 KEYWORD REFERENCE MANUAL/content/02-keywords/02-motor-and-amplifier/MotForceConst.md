@@ -22,7 +22,7 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-12-09'
+last_updated: '2026-12-13'
 doc_revision: '2026.12'
 ---
 
@@ -67,7 +67,7 @@ AMotForceConst=76.5   ; AKM100-B1, N per amp RMS from the data sheet
 AMagneticPitch=42     ; must be set as well
 ```
 
-On AGM800 firmware with the load-estimator fix (Firmware-Main #2710), collision detection accepts any positive MotForceConst for linear and voice-coil motors, including 10.0. Enter the value from the motor data sheet.
+On AGM800 firmware 5.3.0 and later, collision detection accepts any positive MotForceConst for linear and voice-coil motors, including 10.0. Enter the value from the motor data sheet.
 
 ## See also
 

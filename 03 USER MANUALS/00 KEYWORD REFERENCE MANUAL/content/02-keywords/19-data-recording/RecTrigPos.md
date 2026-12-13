@@ -48,8 +48,8 @@ overrides:
     array_size: 2
   agd101-ec-17a:
     array_size: 2
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # RecTrigPos
 
@@ -75,7 +75,7 @@ ARecTrigPos[1]      ; query the first scope pre-trigger percentage
 
 If `RecLength[1] = 16384` and `RecTrigPos[1] = 10`, the first scope will have 1638 pre-trigger data points and 14746 post-trigger data points. The recorder rounds the pre-trigger count to the nearest whole sample per channel, rounding a half sample up.
 
-With `RecLength[1] = 205` and `RecTrigPos[1] = 20`, each channel retains 41 samples before the trigger. The sample that satisfies the trigger is sample 42 and starts the remaining 164 samples. At 0% the triggering sample comes first. At 100% every retained sample precedes it. These positions apply to configured triggers on firmware containing the recorder correction. [Ring header fields](RecDataA-RecDataB.md) · [Firmware change #2675](https://github.com/akribis-agito/Firmware-Main/pull/2675)
+With `RecLength[1] = 205` and `RecTrigPos[1] = 20`, each channel retains 41 samples before the trigger. The sample that satisfies the trigger is sample 42 and starts the remaining 164 samples. At 0% the triggering sample comes first. At 100% every retained sample precedes it. These positions apply to configured triggers on firmware 5.3.0 and later. [Ring header fields](RecDataA-RecDataB.md)
 
 ## See also
 

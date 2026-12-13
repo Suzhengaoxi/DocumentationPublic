@@ -62,7 +62,7 @@ language: zh-CN
 
 ## 启用锁存 FIFO 时
 
-以锁存 FIFO 构建的 Central-i 固件（编译开关 `CFG_CI_LOCK_FIFO = 1`，AGM800 和 AGM800-EC 从固件 5.3.0-rc6 起默认启用）会在具备 FIFO 的远程单元上读空其 FIFO，在 FIFO 容量和传输吞吐量允许的范围内，将保留的边沿作为独立捕获返回。使用 FIFO 时：
+以锁存 FIFO 构建的 Central-i 固件（编译开关 `CFG_CI_LOCK_FIFO = 1`，AGM800 和 AGM800-EC 从固件 5.3.0 起默认启用）会在具备 FIFO 的远程单元上读空其 FIFO，在 FIFO 容量和传输吞吐量允许的范围内，将保留的边沿作为独立捕获返回。使用 FIFO 时：
 
 | 情形 | `LockCntr` | `LockLost` |
 |---|---|---|

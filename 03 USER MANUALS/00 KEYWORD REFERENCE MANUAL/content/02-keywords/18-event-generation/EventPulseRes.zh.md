@@ -43,7 +43,7 @@ language: zh-CN
 
 控制器在使能事件时将请求的宽度转换为脉冲生成器的内部时基。为保持全范围精度，它根据请求的时长自动选择粗步长或细步长内部时间步，使极短脉冲和较长脉冲均能精确计时。更改 `EventPulseRes` 会改变给定数值宽度的解释方式，因此更改后请检查 [EventPulseWid](EventPulseWid.md) 和所有 [EventTableWid](EventTableWid.md) 项。
 
-`EventPulseRes` 用于选择输入单位。对于使用 100 MHz 时钟和增量式或硬件 SIN-COS 反馈的 Central-i 远程驱动器，约 163.8 µs 以内的脉宽由主控按最接近的 20 ns 步长舍入，更长的脉宽采用 5.12 µs 步长。最大值取决于事件模式和固件版本。在包含软件表脉宽修复的 AGM800 和 AGM800-EC 固件中，逐点加载的 `EventType=2` 表中每一行的脉宽上限均为 **41.93792 ms**。5.3.0-rc7 的行为、切换模式及硬件表的独立规则见脉宽说明。独立产品使用自己的定时器，并按其步长向下取整。[EventPulseWid](EventPulseWid.md)
+`EventPulseRes` 用于选择输入单位。对于使用 100 MHz 时钟和增量式或硬件 SIN-COS 反馈的 Central-i 远程驱动器，约 163.8 µs 以内的脉宽由主控按最接近的 20 ns 步长舍入，更长的脉宽采用 5.12 µs 步长。最大值取决于事件模式和固件版本。在 AGM800 和 AGM800-EC 固件 5.3.0 及更高版本中，逐点加载的 `EventType=2` 表中每一行的脉宽上限均为 **41.93792 ms**。切换模式及硬件表的独立规则见脉宽说明。独立产品使用自己的定时器，并按其步长向下取整。[EventPulseWid](EventPulseWid.md)
 
 ## 示例
 

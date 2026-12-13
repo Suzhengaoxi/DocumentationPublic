@@ -58,9 +58,9 @@ $$
 - $V_s$ = [FricVStribPos](FricVStribPos.md) 或 [FricVStribNeg](FricVStribNeg.md)：起动峰衰减到库仑摩擦补偿电流所跨越的速度
 - $v$ 来自 [FricVelSrc](FricVelSrc.md)；$v_{fb}$ 始终为速度反馈。
 
-方法 1 取代了 5.3.0-rc4 中独立的 Stribeck 前馈（`StribOn` 及 `Strib*` 关键字）。象限切换补偿（[FricQSCOn](FricQSCOn.md)）仅叠加在方法 0、2、3 和 4 上；方法 1 和 5 已包含起动电平。
+象限切换补偿（[FricQSCOn](FricQSCOn.md)）仅叠加在方法 0、2、3 和 4 上；方法 1 和 5 已包含起动电平。
 
-取值范围为 0 至 5。在 5.3.0-rc4 或 rc5 下保存的值不会被转换：这些候选版本的编号为 1 线性、2 迟滞、3 play、4 LuGre（rc5 另有 5 为 Stribeck），因此保存的值在 rc6 及之后选择的是另一种模型。从 rc4 或 rc5 升级后，请重新输入摩擦设置。
+取值范围为 0 至 5。
 
 ## 示例
 
@@ -72,6 +72,6 @@ AFricQSCOn=0       ; 同时关闭起动和换向补偿
 
 ## 另请参阅
 
-- [摩擦前馈](00-overview.md) — 整个环节、整定顺序及 rc4 变更
+- [摩擦前馈](00-overview.md) — 整个环节及整定顺序
 - [FricLim](FricLim.md) — 环节输出的钳位
 - [CurrFFWValues](../../02-keywords/11-control-tuning/05-feedforwards/CurrFFWValues.md) — 读回摩擦电流（索引 6）

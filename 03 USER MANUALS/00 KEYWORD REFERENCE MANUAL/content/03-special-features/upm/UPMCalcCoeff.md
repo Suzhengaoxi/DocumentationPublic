@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-10-20'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # UPMCalcCoeff
 
@@ -39,7 +39,7 @@ This keyword is available from v5 (central-i).
 
 ## Changes between versions
 
-Firmware up to and including v5.3.0-rc5 refuses UPMCalcCoeff with the motor on (error 22, not valid with motor on); turn the motor off, issue UPMCalcCoeff, then turn the motor on again. Later firmware accepts it with the motor on at standstill. In motion it is refused on every version.
+Firmware before 5.3.0 refuses UPMCalcCoeff with the motor on (error 22, not valid with motor on); turn the motor off, issue UPMCalcCoeff, then turn the motor on again. Later firmware accepts it with the motor on at standstill. In motion it is refused on every version.
 
 **See also:**
 

@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-28'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # EventPulseWid
 
@@ -49,9 +49,7 @@ When events are armed, the controller converts the width into the pulse generato
 
 Central-i masters round the requested width to the nearest timer step. At a remote clock of 100 MHz the fine step is **20 ns** for widths up to about 163.8 µs, and the coarse step is **5.12 µs** for longer widths. Stand-alone products use a different timer with a shorter maximum and round down to the timer step.
 
-On AGM800 and AGM800-EC firmware containing the software-table width fix, a streamed table (`EventType=2` with incremental or hardware SIN-COS feedback) limits the first and every subsequent pulse to **41.93792 ms** (8,191 coarse steps). The limit applies to the magnitude of both explicit and inherited widths. An inherited negative width keeps its inverted polarity. A first table entry set to zero still selects toggle mode. Other event modes retain their own limits. The 18-bit arming format can encode up to about 1.34 s, subject to the remote hardware. [Firmware-Main #2675](https://github.com/akribis-agito/Firmware-Main/pull/2675)
-
-**5.3.0-rc7 compatibility.** The first streamed table row used the 18-bit arming format. Later rows sent only the low 13 bits of the converted width. For example, a later 50 ms request encoded about 8.06 ms. Keep streamed widths within 41.93792 ms on that firmware.
+On AGM800 and AGM800-EC firmware 5.3.0 and later, a streamed table (`EventType=2` with incremental or hardware SIN-COS feedback) limits the first and every subsequent pulse to **41.93792 ms** (8,191 coarse steps). The limit applies to the magnitude of both explicit and inherited widths. An inherited negative width keeps its inverted polarity. A first table entry set to zero still selects toggle mode. Other event modes retain their own limits. The 18-bit arming format can encode up to about 1.34 s, subject to the remote hardware.
 
 ### AGM800 prepared hardware tables
 

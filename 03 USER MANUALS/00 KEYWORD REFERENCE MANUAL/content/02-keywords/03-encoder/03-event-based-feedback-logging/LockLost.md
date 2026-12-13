@@ -21,8 +21,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # LockLost
 
@@ -61,7 +61,7 @@ In a motor-off bench test, an AGM800 and AGA101 remote received four internally 
 
 ## With the lock FIFO
 
-Central-i firmware built with the lock FIFO (compile switch `CFG_CI_LOCK_FIFO = 1`, enabled by default on AGM800 and AGM800-EC starting with firmware 5.3.0-rc6) drains a FIFO on remotes that have one, so retained edges can be returned as separate captures while FIFO capacity and transfer throughput permit. With the FIFO in use:
+Central-i firmware built with the lock FIFO (compile switch `CFG_CI_LOCK_FIFO = 1`, enabled by default on AGM800 and AGM800-EC starting with firmware 5.3.0) drains a FIFO on remotes that have one, so retained edges can be returned as separate captures while FIFO capacity and transfer throughput permit. With the FIFO in use:
 
 | Situation | `LockCntr` | `LockLost` |
 |---|---|---|

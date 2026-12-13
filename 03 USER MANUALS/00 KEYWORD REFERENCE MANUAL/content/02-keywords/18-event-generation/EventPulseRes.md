@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # EventPulseRes
 
@@ -42,7 +42,7 @@ Selects the time unit used to interpret the event pulse width: microseconds or n
 
 The controller converts the requested width into the pulse generator's internal timebase when events are armed. To preserve precision across the full range, it automatically selects a coarse or fine internal time step depending on the requested duration, so both very short and longer pulses are timed accurately. Changing `EventPulseRes` rescales how a given numeric width is interpreted, so review [EventPulseWid](EventPulseWid.md) and any [EventTableWid](EventTableWid.md) entries after changing it.
 
-`EventPulseRes` selects the input unit. On a Central-i remote with a 100 MHz clock and incremental or hardware SIN-COS feedback, the master rounds to the nearest 20 ns step for widths up to about 163.8 µs, then uses a 5.12 µs step. The maximum depends on the event mode and firmware. AGM800 and AGM800-EC firmware containing the software-table width fix limits every streamed `EventType=2` row to **41.93792 ms**. See the width reference for the 5.3.0-rc7 behavior, toggle mode and the separate hardware-table rule. Stand-alone products use their own timer and round down to its step. [EventPulseWid](EventPulseWid.md)
+`EventPulseRes` selects the input unit. On a Central-i remote with a 100 MHz clock and incremental or hardware SIN-COS feedback, the master rounds to the nearest 20 ns step for widths up to about 163.8 µs, then uses a 5.12 µs step. The maximum depends on the event mode and firmware. AGM800 and AGM800-EC firmware 5.3.0 and later limits every streamed `EventType=2` row to **41.93792 ms**. See the width reference for toggle mode and the separate hardware-table rule. Stand-alone products use their own timer and round down to its step. [EventPulseWid](EventPulseWid.md)
 
 ## Examples
 

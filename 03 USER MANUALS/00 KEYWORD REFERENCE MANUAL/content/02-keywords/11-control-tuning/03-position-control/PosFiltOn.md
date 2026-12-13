@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # PosFiltOn
 
@@ -53,7 +53,7 @@ After changing `PosFiltOn` or [PosFiltDef](PosFiltDef.md), run [CalcFilters](../
 
 ## Low-pass reference state
 
-For AGM800 and AGM800-EC firmware containing [Firmware-Main #1177](https://github.com/akribis-agito/Firmware-Main/issues/1177), the precision correction applies to the first- and second-order low-pass response at index 1. An instant filter recalculation resets its histories; a gradual recalculation preserves the reference histories while updating the response. Changing the requested definition alone does not select a new internal calculation path: it follows the coefficients successfully applied by [CalcFilters](../01-general-keywords/CalcFilters.md).
+For AGM800 and AGM800-EC firmware 5.3.0 and later, the precision correction applies to the first- and second-order low-pass response at index 1. An instant filter recalculation resets its histories; a gradual recalculation preserves the reference histories while updating the response. Changing the requested definition alone does not select a new internal calculation path: it follows the coefficients successfully applied by [CalcFilters](../01-general-keywords/CalcFilters.md).
 
 Bypassing index 1 passes the reference through. Bypassing a filter while the motor is on is distinct from a motor-off or position reset; it is not a request to reinitialize the motion reference.
 

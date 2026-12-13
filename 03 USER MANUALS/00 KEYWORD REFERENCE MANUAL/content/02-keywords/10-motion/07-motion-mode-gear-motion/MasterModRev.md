@@ -24,8 +24,8 @@ attributes:
 overrides:
   ci-master:
     data_type: int64
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # MasterModRev
 
@@ -67,7 +67,7 @@ AMasterModRev            ; read current value
 
 ## Changes between versions
 
-The legacy YiGuang firmware applied wrap correction after gearing, so a saved period is in follower counts. To migrate a nonzero period with a nonzero gear ratio, divide its magnitude by the absolute value of the old gear ratio (saved `MasterFact / 65536`). For a legacy ratio of 1:2 or −1:2, a period of 500 follower counts becomes 1,000 master counts. Check that this equals the physical master wrap period before reusing the setting. A zero period still disables correction. An incorrect period can turn a normal master wrap into a large follower command. [Migration note](https://github.com/akribis-agito/Firmware-Main/blob/develop/docs/engineering/Gearing-Migration.md)
+The legacy YiGuang firmware applied wrap correction after gearing, so a saved period is in follower counts. To migrate a nonzero period with a nonzero gear ratio, divide its magnitude by the absolute value of the old gear ratio (saved `MasterFact / 65536`). For a legacy ratio of 1:2 or −1:2, a period of 500 follower counts becomes 1,000 master counts. Check that this equals the physical master wrap period before reusing the setting. A zero period still disables correction. An incorrect period can turn a normal master wrap into a large follower command.
 
 ## See also
 

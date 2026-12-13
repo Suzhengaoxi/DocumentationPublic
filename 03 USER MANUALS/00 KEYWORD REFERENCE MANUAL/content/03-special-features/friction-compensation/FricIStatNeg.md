@@ -21,8 +21,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FricIStatNeg
 
@@ -38,7 +38,7 @@ Methods 1 (Stribeck) and 5 (LuGre) start from this level at low speed and fade t
 
 The model compares magnitudes. If the magnitude of `FricIStatNeg` is smaller than that of `FricINeg`, the model uses the magnitude of `FricINeg` for breakaway.
 
-The keyword is set separately for each direction, so an axis that is lighter one way than the other can be matched. Values saved under 5.3.0-rc4 are not converted. After upgrading from rc4, re-enter the friction settings.
+The keyword is set separately for each direction, so an axis that is lighter one way than the other can be matched.
 
 ## Examples
 

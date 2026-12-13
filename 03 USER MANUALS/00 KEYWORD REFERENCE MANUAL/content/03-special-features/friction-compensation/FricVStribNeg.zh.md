@@ -36,7 +36,7 @@ language: zh-CN
 
 ## 概述
 
-`FricVStribNeg` 是在负方向上，起动电平衰减到库仑摩擦补偿电流所跨越的速度。单位为 counts/s，以正数输入。适用于 AGM800 和 AGM800-EC（central-i v5）。它是 5.3.0 新增的关键字（CAN 代码 922，在 rc4 中为 `StribEps`）。
+`FricVStribNeg` 是在负方向上，起动电平衰减到库仑摩擦补偿电流所跨越的速度。单位为 counts/s，以正数输入。适用于 AGM800 和 AGM800-EC（central-i v5）。它是 5.3.0 新增的关键字（CAN 代码 922）。
 
 ## 工作原理
 

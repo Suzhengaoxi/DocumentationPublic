@@ -1,7 +1,7 @@
 ---
 summary: Per-scope arrays holding recording metadata and raw (unconverted) captured data.
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # RecDataA/RecDataB
 
@@ -19,7 +19,7 @@ The metadata for each scope is stored in the first 80 entries of the array. The 
 
 Fields 23–25 are physical ring indices. To read a completed capture in time order, start at field 23 and read the number of cells in field 1, wrapping to index 81 after the last data slot. The final cell is at field 25, even if its index is smaller than field 23.
 
-For firmware containing the recorder correction, field 24 points to the first channel of the sample that satisfies the combined trigger. At 0% pretrigger this equals field 23. At 100% the entire capture precedes the trigger, so field 24 marks the slot immediately after field 25, wrapping if necessary. With no trigger configured (type 0), field 24 marks the configured position within the ring and conveys no observed event. Earlier firmware can place the marker one sample after the observed crossing. [Firmware change #2675](https://github.com/akribis-agito/Firmware-Main/pull/2675)
+For firmware 5.3.0 and later, field 24 points to the first channel of the sample that satisfies the combined trigger. At 0% pretrigger this equals field 23. At 100% the entire capture precedes the trigger, so field 24 marks the slot immediately after field 25, wrapping if necessary. With no trigger configured (type 0), field 24 marks the configured position within the ring and conveys no observed event. Earlier firmware can place the marker one sample after the observed crossing.
 
 | Index | Descriptions |
 |---|---|

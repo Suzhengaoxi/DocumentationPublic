@@ -65,7 +65,7 @@ The levels are used as magnitudes; the sign comes from the direction of travel.
 
 ## FricLim
 
-`FricLim` is kept as it is for now: one clamp on the whole stage, default 40 % of `PeakCL`. The firmware does not report when it is limiting. Whether the friction stage needs its own clamp at all is an open question (Firmware-Main #1423).
+`FricLim` is kept as it is for now: one clamp on the whole stage, default 40 % of `PeakCL`. The firmware does not report when it is limiting. Whether the friction stage needs its own clamp at all is an open question.
 
 ## Gravity and constant offsets
 
@@ -80,27 +80,6 @@ Tune with `FFFiltOn` = 0 so the filter does not hide what friction is doing.
 3. **Slope.** Last, run at a few higher speeds and set `FricViscous` so the remaining current no longer grows with speed.
 
 Then turn `FFFiltOn` back on if you use the feedforward filter, and check the reversals.
-
-## Changes from 5.3.0-rc4
-
-5.3.0 merges the rc4 Stribeck feedforward into this stage as `FricMethod` = 1 and renames several keywords. **There is no compatibility layer**: values saved under rc4 are not converted. After upgrading, re-enter the friction settings.
-
-| rc4 keyword (CAN) | 5.3.0 | Note |
-|---|---|---|
-| StribOn (920) | `FricMethod` = 1 | Code 920 is now unused. |
-| StribVs (921) | [FricVStribPos](FricVStribPos.md) / [FricVStribNeg](FricVStribNeg.md) | Now per direction; 921 is `FricVStribPos`. |
-| StribEps (922) | [FricVBandPos](FricVBandPos.md) / [FricVBandNeg](FricVBandNeg.md) | The tanh width is the band; 922 is now `FricVStribNeg`. |
-| StribFc (923) | [FricIPos](FricIPos.md) / [FricINeg](FricINeg.md) | Code 923 is now unused. |
-| StribFsEx (924) | [FricIStatPos](FricIStatPos.md) / [FricIStatNeg](FricIStatNeg.md) | Now an absolute level: rc4 StribFc + StribFsEx. Code 924 is now unused. |
-| StribLim (925) | [FricLim](FricLim.md) | Same code; now clamps the whole stage. |
-| FricVBlindPos / FricVBlindNeg (930/931) | [FricVBandPos](FricVBandPos.md) / [FricVBandNeg](FricVBandNeg.md) | Renamed, same codes. |
-| FricSigma0 / FricSigma1 (935/936) | [FricBrstlStf](FricBrstlStf.md) / [FricBrstlDmp](FricBrstlDmp.md) | Renamed, same codes. |
-| FricCurr (937) | [CurrFFWValues](../../02-keywords/11-control-tuning/05-feedforwards/CurrFFWValues.md)`[6]` | Code 937 is now unused. |
-| FricQSCDelay (940) | [FricQSCHold](FricQSCHold.md) | Same code; now in µs instead of control cycles. |
-
-LuGre (method 5) now reads the Stribeck velocity from `FricVStribPos`/`FricVStribNeg`; in rc4 it read the band.
-
-To set up the rc4 Stribeck behaviour in 5.3.0: `FricMethod` = 1, `FricIPos` = StribFc, `FricINeg` = −StribFc, `FricIStatPos` = StribFc + StribFsEx, `FricIStatNeg` = −(StribFc + StribFsEx), `FricVBandPos` = `FricVBandNeg` = StribEps, `FricVStribPos` = `FricVStribNeg` = StribVs, `FricLim` = StribLim, `FricViscous` = 0, `FricVelSrc` = 0.
 
 ## See also
 

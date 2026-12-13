@@ -22,8 +22,8 @@ attributes:
 overrides:
   ci-master:
     array_size: 7
-last_updated: '2026-11-28'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # CurrFFWValues
 
@@ -44,7 +44,7 @@ Read-only feedforward currents: the filtered total and its parts, in mA.
 
 ## How it works
 
-On AGM800 and AGM800-EC, index 6 is the output of the friction feedforward stage after the [FricLim](../../../03-special-features/friction-compensation/FricLim.md) clamp. It replaces `FricCurr` from 5.3.0-rc4. It reads 0 when the stage is off or not running (for example in current mode).
+On AGM800 and AGM800-EC, index 6 is the output of the friction feedforward stage after the [FricLim](../../../03-special-features/friction-compensation/FricLim.md) clamp. It reads 0 when the stage is off or not running (for example in current mode).
 
 Index 1 is what the feedforward filter ([FFFiltOn](FFFiltOn.md) / [FFFiltDef](FFFiltDef.md)) puts out. On AGM800 and AGM800-EC, the friction current goes through that filter together with the velocity and acceleration terms, so index 1 includes friction. With `FFFiltOn` = 0, index 1 is the plain sum. With `FFFiltOn` = 1, index 1 lags index 6 at reversals. During the two control cycles of a CNC feedforward skip, the feedforward going into the filter is zeroed (friction included), so index 1 drops — straight to 0 with `FFFiltOn` = 0 — while indexes 2 to 6 keep their values. In velocity mode and in force mode with [ForcePIVOn](../07-force-control/ForcePIVOn.md) = 1, the velocity and acceleration terms are not used, and index 1 carries friction only.
 

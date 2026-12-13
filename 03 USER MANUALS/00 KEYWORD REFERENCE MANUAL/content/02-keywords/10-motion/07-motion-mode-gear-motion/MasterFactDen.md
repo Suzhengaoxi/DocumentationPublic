@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-23'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # MasterFactDen
 
@@ -51,7 +51,7 @@ Each control cycle the controller then applies the ratio with a **quotient-and-r
 
 ### Migrating a saved ratio
 
-In the host comparison at 2:5, legacy gearing rounded the factor down to 26214/65536. Over about 1.51 billion follower counts of positive travel the legacy follower ended 23,040 counts behind v5. The difference scales with net master travel and changes sign when travel reverses. Across the ratios tested, v5 stayed within half a count of the intended position. The separate velocity-feedforward comparison differed by at most one count. [Gearing migration study](https://github.com/akribis-agito/Firmware-Main/blob/b767c53b79d07e8b825c9889cfc4779867087f9c/docs/convergence/gearing_ffw_divergence_study.md)
+In the host comparison at 2:5, legacy gearing rounded the factor down to 26214/65536. Over about 1.51 billion follower counts of positive travel the legacy follower ended 23,040 counts behind v5. The difference scales with net master travel and changes sign when travel reverses. Across the ratios tested, v5 stayed within half a count of the intended position. The separate velocity-feedforward comparison differed by at most one count.
 
 ### Worked example
 

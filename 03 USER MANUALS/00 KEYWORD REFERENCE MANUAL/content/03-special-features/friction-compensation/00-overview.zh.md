@@ -65,7 +65,7 @@ $$
 
 ## FricLim
 
-`FricLim` 目前保持现状：整个环节一个钳位，默认值为 `PeakCL` 的 40%。固件不会报告钳位正在限幅。摩擦环节是否需要单独的钳位尚待确定（Firmware-Main #1423）。
+`FricLim` 目前保持现状：整个环节一个钳位，默认值为 `PeakCL` 的 40%。固件不会报告钳位正在限幅。摩擦环节是否需要单独的钳位尚待确定。
 
 ## 重力和恒定偏置
 
@@ -80,27 +80,6 @@ $$
 3. **斜率。** 最后，在几个更高的速度下运行，设置 `FricViscous`，使剩余电流不再随速度增大。
 
 如果使用前馈滤波器，再把 `FFFiltOn` 重新打开，并检查换向情况。
-
-## 相对 5.3.0-rc4 的变更
-
-5.3.0 把 rc4 的 Stribeck 前馈并入该环节，成为 `FricMethod` = 1，并更名了若干关键字。**没有兼容层**：在 rc4 下保存的值不会被转换。升级后，请重新输入摩擦设置。
-
-| rc4 关键字（CAN） | 5.3.0 | 说明 |
-|---|---|---|
-| StribOn (920) | `FricMethod` = 1 | 代码 920 现已不再使用。 |
-| StribVs (921) | [FricVStribPos](FricVStribPos.md) / [FricVStribNeg](FricVStribNeg.md) | 现在按方向分别设置；921 为 `FricVStribPos`。 |
-| StribEps (922) | [FricVBandPos](FricVBandPos.md) / [FricVBandNeg](FricVBandNeg.md) | tanh 宽度即死区；922 现为 `FricVStribNeg`。 |
-| StribFc (923) | [FricIPos](FricIPos.md) / [FricINeg](FricINeg.md) | 代码 923 现已不再使用。 |
-| StribFsEx (924) | [FricIStatPos](FricIStatPos.md) / [FricIStatNeg](FricIStatNeg.md) | 现为绝对电平：rc4 StribFc + StribFsEx。代码 924 现已不再使用。 |
-| StribLim (925) | [FricLim](FricLim.md) | 代码不变；现在钳位整个环节。 |
-| FricVBlindPos / FricVBlindNeg (930/931) | [FricVBandPos](FricVBandPos.md) / [FricVBandNeg](FricVBandNeg.md) | 已更名，代码不变。 |
-| FricSigma0 / FricSigma1 (935/936) | [FricBrstlStf](FricBrstlStf.md) / [FricBrstlDmp](FricBrstlDmp.md) | 已更名，代码不变。 |
-| FricCurr (937) | [CurrFFWValues](../../02-keywords/11-control-tuning/05-feedforwards/CurrFFWValues.md)`[6]` | 代码 937 现已不再使用。 |
-| FricQSCDelay (940) | [FricQSCHold](FricQSCHold.md) | 代码不变；单位由控制周期改为 µs。 |
-
-LuGre（方法 5）现在从 `FricVStribPos`/`FricVStribNeg` 读取 Stribeck 速度；在 rc4 中它读取的是死区。
-
-在 5.3.0 中重现 rc4 的 Stribeck 行为：`FricMethod` = 1，`FricIPos` = StribFc，`FricINeg` = −StribFc，`FricIStatPos` = StribFc + StribFsEx，`FricIStatNeg` = −(StribFc + StribFsEx)，`FricVBandPos` = `FricVBandNeg` = StribEps，`FricVStribPos` = `FricVStribNeg` = StribVs，`FricLim` = StribLim，`FricViscous` = 0，`FricVelSrc` = 0。
 
 ## 另请参阅
 

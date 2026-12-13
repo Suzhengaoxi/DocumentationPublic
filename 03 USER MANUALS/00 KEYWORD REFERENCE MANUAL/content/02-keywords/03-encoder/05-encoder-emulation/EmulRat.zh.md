@@ -54,7 +54,7 @@ language: zh-CN
 
 ## Central-i 编码器仿真
 
-在 AGM800 或 AGM800-EC 主站上（固件包含 [Firmware-Main #2354](https://github.com/akribis-agito/Firmware-Main/issues/2354)），`EmulRat` 还驱动所连接 Central-i 远程单元上的编码器仿真。仅当远程单元报告该能力时才适用：FEATURES 字 4 的位 0，即 [CIIdentity](../../01-system/05-central-i/CIIdentity.md)`[28]` 的位 0，AGA155 FPGA 映像自 [FPGA-main #871](https://github.com/akribis-agito/FPGA-main/pull/871) 起置位该位。其他远程单元保持不变，主站不会向其写入任何内容。
+在 AGM800 或 AGM800-EC 主站上（固件 5.3.0 及更高版本），`EmulRat` 还驱动所连接 Central-i 远程单元上的编码器仿真。仅当远程单元报告该能力时才适用：FEATURES 字 4 的位 0，即 [CIIdentity](../../01-system/05-central-i/CIIdentity.md)`[28]` 的位 0。其他远程单元保持不变，主站不会向其写入任何内容。
 
 - **设置。** 主站将 `EmulRat` 与 [VEncOn](../06-virtual-encoder/VEncOn.md) 作为一个设置一起发送。写入任一关键字时应用，并在每次连接和重新连接时再次应用。
   - 分频数为 `|EmulRat|`，0 按 1 处理。

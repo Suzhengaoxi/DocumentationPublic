@@ -53,7 +53,7 @@ On older hardware revisions the emulation output also has to be muxed onto the d
 
 ## Central-i encoder emulation
 
-On an AGM800 or AGM800-EC master (firmware with [Firmware-Main #2354](https://github.com/akribis-agito/Firmware-Main/issues/2354)), `EmulRat` also drives encoder emulation on a connected Central-i remote. This applies only when the remote reports the capability: FEATURES word 4 bit 0, read as bit 0 of [CIIdentity](../../01-system/05-central-i/CIIdentity.md)`[28]`, which AGA155 FPGA images set from [FPGA-main #871](https://github.com/akribis-agito/FPGA-main/pull/871). Other remotes are unchanged, and the master writes nothing to them.
+On an AGM800 or AGM800-EC master (firmware 5.3.0 and later), `EmulRat` also drives encoder emulation on a connected Central-i remote. This applies only when the remote reports the capability: FEATURES word 4 bit 0, read as bit 0 of [CIIdentity](../../01-system/05-central-i/CIIdentity.md)`[28]`. Other remotes are unchanged, and the master writes nothing to them.
 
 - **Settings.** The master sends `EmulRat` and [VEncOn](../06-virtual-encoder/VEncOn.md) together as one setting. It applies them when you write either keyword, and again on every connect and reconnect.
   - The divisor is `|EmulRat|`, with 0 treated as 1.

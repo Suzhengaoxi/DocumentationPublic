@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-01'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # Identity
 
@@ -114,14 +114,6 @@ Additional internal type codes exist for non-standard products; the codes above 
 `Identity[25]` and `Identity[62]` are bitfields in which each bit advertises support for a specific firmware capability. Host software tests these bits to decide which features are available, rather than inferring capability from the firmware version number. Word 1 (`Identity[25]`) carries the bulk of the flags — for example learn-commutation, additional CNC segment features, vector motion mode, true-jerk CNC, smooth auto-phase, dynamic (indirect) array indexing, and Halls-only commutation. Word 2 (`Identity[62]`) carries newer flags as word 1 fills up. For example, bit `0x40` of word 2 is set when the firmware supports [push events](../06-push-events/00-overview.md).
 
 To test a capability, mask the word with the bit for that feature; a non-zero result means the feature is present. Because the bit assignments grow with each release, treat any bit that the running firmware does not set as "not supported".
-
-
-No `Identity` bit advertises the friction method numbering. Firmware 5.3.0-rc6
-and later number [FricMethod](../../../03-special-features/friction-compensation/FricMethod.md)
-Stribeck-first: 0 off, 1 Stribeck, 2 linear, 3 hysteresis, 4 play, 5 LuGre.
-The 5.3.0-rc4 and rc5 candidates numbered it 1 linear, 2 hysteresis, 3 play,
-4 LuGre, and on rc5 also 5 Stribeck. Existing parameter files retain their
-numeric method and are not migrated.
 
 ## Examples
 

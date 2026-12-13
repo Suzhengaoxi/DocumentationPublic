@@ -45,7 +45,7 @@ language: zh-CN
 - 如果 `VEncModRev = 0`，则不进行回绕处理；假定源永不翻转。
 - 如果 `VEncModRev ≠ 0` 且源在单个周期内的变化超过 `VEncModRev` 的**一半**，生成器会将跟踪存储及 [VEncValue](VEncValue.md) 移动一个经缩放的范围，以补偿回绕。
 
-在包含 [Firmware-Main #1103](https://github.com/akribis-agito/Firmware-Main/issues/1103) 修复的固件中，源步长的容量检查在此补偿之后进行。如果补偿后的步长超过每采样周期的容量，跟踪将从新参考值重新开始，并丢弃该步长。电机使能时，故障 **1066** 仍会触发。参见 [VEncOn](VEncOn.md)。
+在固件 5.3.0 及更高版本中，源步长的容量检查在此补偿之后进行。如果补偿后的步长超过每采样周期的容量，跟踪将从新参考值重新开始，并丢弃该步长。电机使能时，故障 **1066** 仍会触发。参见 [VEncOn](VEncOn.md)。
 
 缩放后的范围由 `VEncModRev` 连同输出缩放 [VEncFact](VEncFact.md) / [VEncFactDen](VEncFactDen.md) 共同计算得出，因此回绕补偿以与生成输出相同的单位施加。
 

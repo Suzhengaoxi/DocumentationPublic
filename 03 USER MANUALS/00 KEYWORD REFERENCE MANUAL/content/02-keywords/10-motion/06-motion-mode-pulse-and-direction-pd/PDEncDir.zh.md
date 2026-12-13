@@ -58,7 +58,7 @@ APDEncDir=1          ; inverted accumulation direction
 
 v4 固件中该关键字为保留项。
 
-自 FPGA v5.5.0-rc3 起，所有产品对 P/D 输入的计数方向一致：方向低电平时递增。在此之前，AGD155-AF、AGD155-EC、AGD200 和 AGD301（以及设置为 P/D 的 Central-i 编码器）在方向高电平时递增，只有 AGD101 在方向低电平时递增。如果您曾在独立驱动器上设置 `PDEncDir = 1` 或调换方向线来补偿，请在升级后撤销。
+自 FPGA 5.5.0 起，所有产品对 P/D 输入的计数方向一致：方向低电平时递增。在此之前，AGD155-AF、AGD155-EC、AGD200 和 AGD301（以及设置为 P/D 的 Central-i 编码器）在方向高电平时递增，只有 AGD101 在方向低电平时递增。如果您曾在独立驱动器上设置 `PDEncDir = 1` 或调换方向线来补偿，请在升级后撤销。
 
 ## 另请参阅
 

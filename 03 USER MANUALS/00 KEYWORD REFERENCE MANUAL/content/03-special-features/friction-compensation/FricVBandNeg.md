@@ -1,6 +1,6 @@
 ---
 keyword: FricVBandNeg
-summary: Zero-crossing band on the negative side, in counts/s (renamed from FricVBlindNeg).
+summary: Zero-crossing band on the negative side, in counts/s.
 availability:
 - ci-master
 can_code: 931
@@ -24,18 +24,18 @@ overrides:
   agm800-ec:
     units: scaling
     scaling: 1.024
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FricVBandNeg
 
 > **AGM800-EC** — The keyword conversion uses the 16,000 Hz control rate and an internal-to-external factor of `1.024`. Reads divide by this factor; accepted writes multiply by it, with rounding for integer values. See [AGM800-EC timing and units](../../02-keywords/01-system/03-timing/AGM800-EC-units.md).
 
-Zero-crossing band on the negative side, in counts/s (renamed from FricVBlindNeg).
+Zero-crossing band on the negative side, in counts/s.
 
 ## Overview
 
-`FricVBandNeg` sets how far into the negative side the velocity must go before the friction stage gives the full level. It is in counts/s and is entered as a positive number. Available on AGM800 and AGM800-EC (central-i v5). It replaces `FricVBlindNeg` from 5.3.0-rc4 (same CAN code).
+`FricVBandNeg` sets how far into the negative side the velocity must go before the friction stage gives the full level. It is in counts/s and is entered as a positive number. Available on AGM800 and AGM800-EC (central-i v5).
 
 ## How it works
 
@@ -49,7 +49,7 @@ Near zero velocity the direction of travel is uncertain, and this band says how 
 | 4 (play) | Width of the ramp that leads to the negative-side level |
 | Quadrant switching | Dead band: no kick until the velocity leaves the band |
 
-LuGre (method 5) does not use the band; it uses [FricVStribNeg](FricVStribNeg.md). A band of 0 means "switch at zero velocity". Values saved under 5.3.0-rc4 are not converted. After upgrading from rc4, re-enter the friction settings.
+LuGre (method 5) does not use the band; it uses [FricVStribNeg](FricVStribNeg.md). A band of 0 means "switch at zero velocity".
 
 ## Examples
 

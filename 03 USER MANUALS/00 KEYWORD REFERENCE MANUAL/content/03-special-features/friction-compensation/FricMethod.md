@@ -21,8 +21,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # FricMethod
 
@@ -57,9 +57,9 @@ with, for the direction of travel:
 - $V_s$ = [FricVStribPos](FricVStribPos.md) or [FricVStribNeg](FricVStribNeg.md): the speed over which the breakaway hump fades to the Coulomb level
 - $v$ comes from [FricVelSrc](FricVelSrc.md); $v_{fb}$ is always the velocity feedback.
 
-Method 1 replaces the separate Stribeck feedforward of 5.3.0-rc4 (`StribOn` and the `Strib*` keywords). Quadrant-switching compensation ([FricQSCOn](FricQSCOn.md)) is added on top of methods 0, 2, 3 and 4 only; methods 1 and 5 already contain the breakaway level.
+Quadrant-switching compensation ([FricQSCOn](FricQSCOn.md)) is added on top of methods 0, 2, 3 and 4 only; methods 1 and 5 already contain the breakaway level.
 
-The range is 0 to 5. Values saved under 5.3.0-rc4 or rc5 are not converted: those candidates numbered the methods 1 linear, 2 hysteresis, 3 play, 4 LuGre (and, on rc5, 5 Stribeck), so a saved value selects a different model on rc6 and later. After upgrading from rc4 or rc5, re-enter the friction settings.
+The range is 0 to 5.
 
 ## Examples
 
@@ -71,6 +71,6 @@ AFricQSCOn=0       ; also turn off the startup and reversal compensation
 
 ## See also
 
-- [Friction feedforward](00-overview.md) — the whole stage, tuning order and rc4 changes
+- [Friction feedforward](00-overview.md) — the whole stage and tuning order
 - [FricLim](FricLim.md) — clamp on the stage output
 - [CurrFFWValues](../../02-keywords/11-control-tuning/05-feedforwards/CurrFFWValues.md) — read back the friction current (index 6)

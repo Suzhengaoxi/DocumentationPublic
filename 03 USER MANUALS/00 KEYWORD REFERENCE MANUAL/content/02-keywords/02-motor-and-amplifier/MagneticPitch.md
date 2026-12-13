@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-11-28'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # MagneticPitch
 
@@ -31,7 +31,7 @@ Linear brushless motor travel in millimetres per electrical period.
 
 ## Overview
 
-CAN 849 is a per-axis parameter saved to flash, with a range of 0 to 1000 mm. It is available on Central-i and on standalone drives with the #1594 firmware change. Older standalone parameter files can omit it. The default of zero means the pitch is unconfigured.
+CAN 849 is a per-axis parameter saved to flash, with a range of 0 to 1000 mm. It is available on Central-i and on standalone drives with firmware 5.3.0 and later. Older standalone parameter files can omit it. The default of zero means the pitch is unconfigured.
 
 For linear brushless motors, counts/mm = EncRes / MagneticPitch when the pitch is positive. For example, 3250 counts per period and 32.5 mm per period gives 100 counts/mm. Rotary and voice-coil encoder conventions are unchanged.
 

@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-10-09'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # VEncModRev
 
@@ -44,7 +44,7 @@ Each control cycle the generator compares the new source value with the previous
 - If `VEncModRev = 0`, no wrap handling is done; the source is assumed never to roll over.
 - If `VEncModRev ≠ 0` and the source changes by more than **half** of `VEncModRev` in a single cycle, the generator compensates a roll-over by shifting its tracking memories and [VEncValue](VEncValue.md) by one scaled span.
 
-In firmware containing [Firmware-Main #1103](https://github.com/akribis-agito/Firmware-Main/issues/1103), the source-step capacity check follows this compensation. If the compensated step exceeds one-sample capacity, tracking restarts at the new reference and that step is discarded. With the motor on, fault **1066** remains. See [VEncOn](VEncOn.md).
+In firmware 5.3.0 and later, the source-step capacity check follows this compensation. If the compensated step exceeds one-sample capacity, tracking restarts at the new reference and that step is discarded. With the motor on, fault **1066** remains. See [VEncOn](VEncOn.md).
 
 The scaled span is computed from `VEncModRev` together with the output scaling [VEncFact](VEncFact.md) / [VEncFactDen](VEncFactDen.md), so the wrap compensation is applied in the same units as the generated output.
 
