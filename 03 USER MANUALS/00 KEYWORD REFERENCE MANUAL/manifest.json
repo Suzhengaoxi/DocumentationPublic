@@ -12812,26 +12812,26 @@
     {
       "path": "04-error-codes/controller-error-codes.md",
       "keyword": "controller-error-codes",
-      "last_updated": "2026-05-30",
-      "doc_revision": "2026.06",
-      "sha256": "3a438cea84e90eb4f0094a6e147d67b3c8cec778758a7d77c06dc6f3605e807d",
+      "last_updated": "2026-11-30",
+      "doc_revision": "2026.12",
+      "sha256": "8a4b2ca1e9ac5b0c705bdeacf3cf4aa8c3e0321848c9cc6ffd1e75a3a9037743",
       "variants": {
         "zh-CN": {
           "path": "04-error-codes/controller-error-codes.zh.md",
-          "sha256": "9de4d0d69dd524d83e387d36176bcd80ecdec761a0a4e6195abd64849b8566b2"
+          "sha256": "f8b3b77dc204cf5b8a872a72e8337b8ddeba57101aebd34b9aa5109c3302c0b9"
         }
       }
     },
     {
       "path": "04-error-codes/instruction-error-codes.md",
       "keyword": "instruction-error-codes",
-      "last_updated": "2026-11-24",
-      "doc_revision": "2026.11",
-      "sha256": "0d6167c3b2018ba7f8f9cc79074d2d88731cef98f7ac0797e8464ef6f2b15655",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "42c57578ea7f7698ee8bff06958db32883ce21b295128778fa56ab30989bca5d",
       "variants": {
         "zh-CN": {
           "path": "04-error-codes/instruction-error-codes.zh.md",
-          "sha256": "0de748b167f70141fd19ae894d0b32c11ba5141fde67202593a28c805b88cfed"
+          "sha256": "7925e21e18f1a6a352a0519becafb7346f0d182b5fcfd4ed98dd80398296bed6"
         }
       }
     },

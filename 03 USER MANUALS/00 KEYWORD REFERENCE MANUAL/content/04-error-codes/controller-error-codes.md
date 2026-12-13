@@ -6,12 +6,15 @@ While controller is operating, it may encounter fault that disables the axis. Th
 
 The following is the list of controller error codes and their descriptions.
 
+Code 0 means no fault.
+
+<!-- BEGIN generated error-code table; do not edit -->
+
 | Error code | Descriptions |
 |---|---|
-| 0 | No error |
 | 1001 | Abort signal was detected |
 | 1002 | Short from motor phase to ground |
-| 1003 | The encoder is disconnected |
+| 1003 | Encoder error (disconnected or other errors) |
 | 1004 | FPGA watchdog not received |
 | 1005 | PWM dead time too short |
 | 1006 | Hall input disconnected |
@@ -33,56 +36,68 @@ The following is the list of controller error codes and their descriptions.
 | 1022 | CPU temperature too high |
 | 1023 | Bus Voltage too high - exceed absolute limitation |
 | 1024 | STO1 activated |
-| 1025 | Over current detected |
-| 1026 | Auxiliary encoder disconnected |
+| 1025 | Over current detected on motor A |
+| 1026 | Auxiliary encoder error (disconnected or other errors) |
 | 1027 | IPM fault |
 | 1028 | The selected encoder type is currently not supported |
 | 1029 | The selected auxiliary encoder type is currently not supported |
 | 1030 | The ECAM master variables changed more than 1 ECAM cycle in 1 sample |
-| 1031 | The FIFO reached a motion segment which results with a too small acceleration:<br> below 1/Ts |
+| 1031 | The FIFO reached a motion segment which results with a too small acceleration: below 1/Ts |
 | 1032 | The main encoder modulus can't be used with input shaping feature |
 | 1033 | Some fault was detected during power on BIT. Use BITFault to read its code |
-| 1034 | STO2 activated or problem with Vcc of amplifier |
+| 1034 | STO2 activated or internal amp. power failure |
 | 1035 | AC Power supply to the control was cut off |
 | 1036 | Over current detected on motor B |
 | 1037 | Over continuous current detected on built-in Linear Amplifier |
 | 1038 | Over voltage detected by the built-in Linear Amplifier |
-| 1039 | AAmpType and BAmpType have conflicting values. Can not be one Linear and<br> one PWM |
+| 1039 | AAmpType and BAmpType have conflicting values. Can not be one Linear and one PWM |
 | 1040 | Motor temperature too high |
-| 1041 | Unexpected error code, consult Agito |
+| 1041 | Unexpected error code. Please consult Agito support |
 | 1042 | Amplifier isolated 5v fault |
 | 1043 | CI Communication was disconnected |
 | 1044 | Motor current over I2T |
 | 1045 | Force error exceeds limit |
 | 1046 | Force control: analog force feedback not defined |
-| 1047 | One of the 5v output pins for encoders or I/O activated the current limitation.<br> Check your HW connections! |
+| 1047 | One of the 5v output pins for encoders or I/O activated the current limitation. Check your HW connections! |
 | 1048 | Other member axis got motor off |
 | 1049 | Dual Loop high difference between velocities |
-| 1050 | External fault input (e.g.: external drive) is activated |
-| 1051 | Internal relay is still switched off. Try waiting more time after power on before<br> enabling the motor |
+| 1050 | External fault input (for example: of external drive) is activated |
+| 1051 | Internal relay is still switched off. Try waiting more time after power on before enabling the motor |
 | 1052 | STO2 activated |
 | 1053 | AmpType value not allowed for this product |
-| 1054 | At least one required phase of the AC Power inputs was cut off. |
+| 1054 | At least one required phase of the AC Power inputs was cut off |
 | 1055 | Position error exceeds limit in open-loop |
 | 1056 | Velocity error exceeds limit in open-loop |
 | 1057 | Force error exceeds limit in open-loop |
-| 1058 | Undervoltage detected on 10.5 V supply (8 V threshold) |
+| 1058 | Undervoltage detected on 10.5v supply (8v threshold) |
 | 1059 | Over current detected on motor C |
 | 1060 | Product temperature (BoardTemp) too high |
 | 1061 | Other gantry member axis got motor off |
-| 1062 | External request to fault with controlled stop: stop ended and motor was disabled |
-| 1063 | Other member axis got motor off |
-| 1064 | Error in the encoder sine/cosine reading |
+| 1062 | External request to Fault with Controlled Stop: stop ended and motor was disabled |
+| 1063 | Other vector member axis got motor off |
+| 1064 | **RETIRED**: There is an error in the encoder sine/cosine reading |
 | 1065 | Stall detection activated, motor is turning off |
 | 1066 | Virtual encoder has exceeded the max number of possible pulses per interrupt |
-| 1067 | Anomaly/collision detected in the system (v5 only) |
+| 1067 | Anomaly/collision detected in the system |
 | 1068 | Abs Encoder Error bit is asserted, either the assembly encoder readhead is not good, or the encoder scale needs to be inspected |
 | 1069 | Abs Encoder CRC has failed beyond a time threshold set by EncAbsErrTime. The noise level might be too high |
 | 1070 | Abs Encoder could not be detected and looks like is disconnected |
-| 1071 | Unstable current loop detected (v5 only) |
-| 1072 | High noise/jitter detected (v5 only) |
-| 1080 | No phasing is detected (v5 only) |
+| 1071 | Unstable current loop detected |
+| 1072 | High noise/jitter detected |
+| 1073 | Collision detected: the load estimator anomaly \|AnomOut\| exceeded AnomThrld, motor was turned off |
+| 1074 | Motor-on refused: load estimator enabled (AnomDetectEn) but a required parameter is invalid. Requires EncRes > 1 and positive motor parameters: rotary MotTorqConst + MotorJ; linear MotForceConst + MotorMass + MagneticPitch; voice coil MotForceConst + MotorMass (AGM800, #1304) |
+| 1075 | Gantry link to the other drive lost (no heartbeat) while the gantry was on. Check the gantry cable and the other drive |
+| 1080 | No phasing is detected |
 | 1081 | CPU background loop watchdog timeout |
+| 1082 | External amplifier fault (e.g. Varedan undervoltage) |
+| 1300 | **RESERVED**: User1: Gear tracking error too high |
+| 1301 | **RESERVED**: Phase A current too high, detected by FPGA |
+| 1302 | **RESERVED**: Phase B current too high, detected by FPGA |
+| 1303 | **RESERVED**: Phase C current too high, detected by FPGA |
+| 1304 | **RESERVED**: Allegro fault output was activated |
+| 1305 | **RESERVED**: FPGA shut down the 28v |
+
+<!-- END generated error-code table -->
 
 ## Trip conditions for the common protections
 
