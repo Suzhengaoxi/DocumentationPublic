@@ -52,6 +52,28 @@ language: zh-CN
 
 **示例计算。** 对于一台旋转电机，[EncRes](../01-general-settings/EncRes.md) = 10000 counts/revolution 且 `EmulRat = 4`，仿真输出每 4 个反馈计数发出一个 A/B 正交边沿。每转即为 `10000 / 4 = 2500` 个 A/B 边沿（≈ 625 个完整 A/B 周期）。设置 `EmulRat = -4` 保持相同的 1:4 比值，但互换 A/B，因此下游设备以相反方向计数。
 
+## Central-i 编码器仿真
+
+在 AGM800 或 AGM800-EC 主站上（固件包含 [Firmware-Main #2354](https://github.com/akribis-agito/Firmware-Main/issues/2354)），`EmulRat` 还驱动所连接 Central-i 远程单元上的编码器仿真。仅当远程单元报告该能力时才适用：FEATURES 字 4 的位 0，即 [CIIdentity](../../01-system/05-central-i/CIIdentity.md)`[28]` 的位 0，AGA155 FPGA 映像自 [FPGA-main #871](https://github.com/akribis-agito/FPGA-main/pull/871) 起置位该位。其他远程单元保持不变，主站不会向其写入任何内容。
+
+- **设置。** 主站将 `EmulRat` 与 [VEncOn](../06-virtual-encoder/VEncOn.md) 作为一个设置一起发送。写入任一关键字时应用，并在每次连接和重新连接时再次应用。
+  - 分频数为 `|EmulRat|`，0 按 1 处理。
+  - 当 `VEncOn = 0` 时，远程单元将其物理主编码器以 A quad B 形式按该分频数分频后重新输出。负值互换 A 与 B。
+  - 当 `VEncOn = 1` 时，无论 `EmulRat` 的符号如何，虚拟编码器信号对都不会互换。
+  - 当 [EventLoad](../../18-event-generation/EventLoad.md) 运行占有远程单元的输出时，写入任一关键字都会被接受，但要到该运行结束后才生效。
+- **输出。** 仿真的 A 与 B 是远程单元 [DOutSelect](../../05-inputs-outputs/05-digital-outputs/DOutSelect.md) 的选择器 8（A）与 9（B），因此可将其路由到任意输出。
+  - 没有仿真的索引（Z）输出。
+  - [EmulFilter](EmulFilter.md) 与 [EmulIndexType](EmulIndexType.md) 在 Central-i 上不适用。
+- **VEncOn = 1。** 选择器 8/9 与以前一样输出虚拟编码器。
+- **默认行为。** 在默认的 `VEncOn = 0` 下，连接后选择器 8/9 仿真主编码器（`EmulRat = 0` 即 1:1）。若要在其上保留虚拟编码器，请设置 `VEncOn = 1`。
+- **源。** 远程单元的主编码器必须是增量 A quad B（[EncType](../01-general-settings/EncType-AuxEncType.md) `1` 且 [EncSubType](../01-general-settings/EncSubType-AuxEncSubType.md) `0`）。
+  - 对于其他编码器类型，设置仍会应用且不记录错误，但远程单元将 A 与 B 保持为低电平。
+  - 当 `EncType` 选择 A quad B 时，主站重新应用该设置，输出随即开始，无需再次写入。
+  - `EncType` 与 `EmulRat`/`VEncOn` 的写入顺序无关紧要。
+- **链路丢失。** 仿真期间若链路丢失，A 与 B 保持为低电平，直到主站在重新连接时重新应用该设置。
+- **路由变更。** 对于任何涉及仿真的变更（变更前或变更后 `VEncOn = 0`），以及连接后的首次应用，主站会短暂取消分配路由到 8/9 的输出，并在远程单元确认新设置后恢复。
+- **错误。** 如果远程单元未确认用户写入的设置，主站在 [ErrLog](../../07-status-and-faults/ErrLog.md) 中记录错误 151。当该变更涉及仿真时，路由到 8/9 的输出保持未分配，期间写入的 [DOutSelect](../../05-inputs-outputs/05-digital-outputs/DOutSelect.md) 也将 8/9 作为未分配应用。关键字写入本身仍会被接受，并保存该值。并非由用户写入触发的应用失败（例如连接时）不记录任何错误。失败的应用会在下一次连接时，或在下一次写入 `EmulRat`、`VEncOn` 或主编码器配置时重试。
+
 ## 示例
 
 ```text

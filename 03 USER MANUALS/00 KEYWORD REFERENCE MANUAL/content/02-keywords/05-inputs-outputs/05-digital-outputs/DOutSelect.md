@@ -51,8 +51,8 @@ overrides:
     array_size: 9
   agd101-ec-17a:
     array_size: 9
-last_updated: '2026-11-30'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # DOutSelect
 
@@ -121,4 +121,4 @@ The signal follows the physical incremental Z receiver, or the main SinCos/NQC Z
 
 Firmware rejects an unsupported source or isolated-pin assignment with range error 14 before storing a direct keyword write. Saved settings that contain index selectors wait for discovery before the output mux is restored. If discovery finishes without support, firmware logs range error 14, resets unsupported selectors to the default 0 in RAM, and rejects the restore batch without changing the hardware mux. Flash contents are unchanged until an explicit save. A subsequent explicit valid assignment applies the normalized map; valid assignments made while discovery is pending are retained and applied after discovery. Unsupported index values are never programmed as another index source. PCSuite hides unsupported choices while preserving selector numbers and validates Apply. Imports/direct clients are also checked by firmware.
 
-Selectors 8/9 keep their pulse/direction behaviour. Encoder emulation is a separate delivery; these index selectors do not enable it.
+Selectors 10/11 do not enable encoder emulation. On a remote that reports encoder emulation (FEATURES word 4 bit 0, read as bit 0 of [CIIdentity](../../01-system/05-central-i/CIIdentity.md)`[28]`), selectors 8 and 9 carry the emulated A and B when [VEncOn](../../03-encoder/06-virtual-encoder/VEncOn.md) is 0; see [EmulRat](../../03-encoder/05-encoder-emulation/EmulRat.md#central-i-encoder-emulation). Otherwise they keep their pulse/direction behaviour.

@@ -68,6 +68,13 @@ language: zh-CN
 
 > **可用性：** 在当前固件中，完整的生成路径已为**独立控制器**实现；Central-i 远程输出路径取决于具体产品。
 
+在连接到报告编码器仿真能力（FEATURES 字 4 的位 0，即 [CIIdentity](../../01-system/05-central-i/CIIdentity.md)`[28]` 的位 0）的 Central-i 远程单元的 AGM800 或 AGM800-EC 主站上，`VEncOn` 还决定远程单元 [DOutSelect](../../05-inputs-outputs/05-digital-outputs/DOutSelect.md) 选择器 8/9 输出的内容：
+
+- `VEncOn = 1`：与以前一样输出虚拟编码器。
+- `VEncOn = 0`：将远程单元的物理主编码器以 A quad B 形式按 [EmulRat](../05-encoder-emulation/EmulRat.md) 分频后重新输出。
+
+主站将 `VEncOn` 与 `EmulRat` 一起发送。源的要求、链路丢失以及所记录的错误，见 [EmulRat](../05-encoder-emulation/EmulRat.md#central-i-编码器仿真)。
+
 ## 示例
 
 ```text

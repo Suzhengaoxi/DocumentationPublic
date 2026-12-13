@@ -1,7 +1,7 @@
 {
   "manual": "Keyword Reference Manual",
   "version": "2026.12",
-  "generated": "2026-12-11",
+  "generated": "2026-12-13",
   "document_count": 995,
   "documents": [
     {
@@ -1632,13 +1632,13 @@
     {
       "path": "02-keywords/03-encoder/05-encoder-emulation/EmulRat.md",
       "keyword": "EmulRat",
-      "last_updated": "2026-06-02",
-      "doc_revision": "2026.06",
-      "sha256": "0e7a69e7f0c3f4d30254dac26d4bb733ca1ee214b190e5f932397eb6494e9839",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "dd1c6fcdf643937db0421b9817cdb6c7a94518c459a866e0ff5ffc7349eba576",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/05-encoder-emulation/EmulRat.zh.md",
-          "sha256": "66b0fa50e564b2240a59741cf477ee5321ac08da2dc6f6cbd28f5da5ec0af610"
+          "sha256": "66f09106921a18c8422001d28a21b7d4f3e4c85acd4453f2cd5d5edb41e6230d"
         }
       }
     },
@@ -1710,13 +1710,13 @@
     {
       "path": "02-keywords/03-encoder/06-virtual-encoder/VEncOn.md",
       "keyword": "VEncOn",
-      "last_updated": "2026-10-09",
-      "doc_revision": "2026.11",
-      "sha256": "e0ba0aba73ab992f270f64c58949ea819b2b29f5bf3a0ea6376b2f2454b88f43",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "7ec6d02b476a1c1325a1c0eb6bd1d6d1365940d04e44ac93f49d2077cf79a517",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/03-encoder/06-virtual-encoder/VEncOn.zh.md",
-          "sha256": "2602d8c94cc88231f224bd3ea6256cb4f5a84e666009bede19dddfb8cda8e2bb"
+          "sha256": "bd714a3851e97754b21888c23ea813cb97d0d1351c8bd1e5090b3337e570edf4"
         }
       }
     },
@@ -2360,13 +2360,13 @@
     {
       "path": "02-keywords/05-inputs-outputs/05-digital-outputs/DOutSelect.md",
       "keyword": "DOutSelect",
-      "last_updated": "2026-11-30",
-      "doc_revision": "2026.11",
-      "sha256": "5e6e80ca918fd636152d9deeae9c661c5806d8ed5aefd84b567ffaff0d68aeaf",
+      "last_updated": "2026-12-13",
+      "doc_revision": "2026.12",
+      "sha256": "6b542eb353f35fa24c079ea52a8e00d4d4762c6073b26ae83961a1a2e2c7e059",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/05-inputs-outputs/05-digital-outputs/DOutSelect.zh.md",
-          "sha256": "8b44314fa3305a893b10d9769a86e6365ae85e0ce30b4b3274fcd76ac4044e8a"
+          "sha256": "b124372e5aec50cf1f07bcf515d2a25d84a032eea070ebdb16bae31f31215291"
         }
       }
     },

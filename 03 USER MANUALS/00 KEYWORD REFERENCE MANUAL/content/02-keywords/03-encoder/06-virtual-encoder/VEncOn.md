@@ -22,8 +22,8 @@ attributes:
   scaling: 1.0
   implemented: final
 overrides: {}
-last_updated: '2026-10-09'
-doc_revision: '2026.11'
+last_updated: '2026-12-13'
+doc_revision: '2026.12'
 ---
 # VEncOn
 
@@ -66,6 +66,13 @@ A source-value step whose scaled magnitude exceeds the product's per-cycle pulse
 The virtual encoder and the fixed encoder-emulation output ([EmulRat](../05-encoder-emulation/EmulRat.md)) drive the **same physical A/B output pins**. When `VEncOn` = 1 the virtual encoder takes over those A/B pins; when `VEncOn` = 0 the A/B pins revert to the fixed emulation path. The index (Z) line is not switched by `VEncOn` — it continues to come from the encoder-emulation path regardless of the virtual-encoder state.
 
 > **Availability:** in the current firmware the full generation path is implemented for the **standalone controller**; the Central-i remote-output path is product-dependent.
+
+On an AGM800 or AGM800-EC master connected to a Central-i remote that reports encoder emulation (FEATURES word 4 bit 0, read as bit 0 of [CIIdentity](../../01-system/05-central-i/CIIdentity.md)`[28]`), `VEncOn` also selects what the remote's [DOutSelect](../../05-inputs-outputs/05-digital-outputs/DOutSelect.md) selectors 8/9 carry:
+
+- `VEncOn = 1`: the virtual encoder, as before.
+- `VEncOn = 0`: the remote's physical main encoder re-emitted as A quad B, divided by [EmulRat](../05-encoder-emulation/EmulRat.md).
+
+The master sends `VEncOn` and `EmulRat` together. [EmulRat](../05-encoder-emulation/EmulRat.md#central-i-encoder-emulation) describes the source requirement, link loss and the errors logged.
 
 ## Examples
 
