@@ -12812,9 +12812,9 @@
     {
       "path": "04-error-codes/controller-error-codes.md",
       "keyword": "controller-error-codes",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-13",
       "doc_revision": "2026.12",
-      "sha256": "8a4b2ca1e9ac5b0c705bdeacf3cf4aa8c3e0321848c9cc6ffd1e75a3a9037743",
+      "sha256": "8ea481a83388828d804946144832ad007b05d05b45801d8827f608a52d39fdb3",
       "variants": {
         "zh-CN": {
           "path": "04-error-codes/controller-error-codes.zh.md",
@@ -12831,7 +12831,7 @@
       "variants": {
         "zh-CN": {
           "path": "04-error-codes/instruction-error-codes.zh.md",
-          "sha256": "7925e21e18f1a6a352a0519becafb7346f0d182b5fcfd4ed98dd80398296bed6"
+          "sha256": "26139f5ff40d6629aed7b826772764612610d2a643bb9b73a7ee7fdd8ced5f9b"
         }
       }
     },

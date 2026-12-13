@@ -85,7 +85,7 @@ Code 0 means no fault.
 | 1071 | Unstable current loop detected |
 | 1072 | High noise/jitter detected |
 | 1073 | Collision detected: the load estimator anomaly \|AnomOut\| exceeded AnomThrld, motor was turned off |
-| 1074 | Motor-on refused: load estimator enabled (AnomDetectEn) but a required parameter is invalid. Requires EncRes > 1 and positive motor parameters: rotary MotTorqConst + MotorJ; linear MotForceConst + MotorMass + MagneticPitch; voice coil MotForceConst + MotorMass (AGM800, #1304) |
+| 1074 | Motor-on refused: load estimator enabled (AnomDetectEn) but a required parameter is invalid. Requires EncRes > 1 and positive motor parameters: rotary MotTorqConst + MotorJ; linear MotForceConst + MotorMass + MagneticPitch; voice coil MotForceConst + MotorMass (AGM800) |
 | 1075 | Gantry link to the other drive lost (no heartbeat) while the gantry was on. Check the gantry cable and the other drive |
 | 1080 | No phasing is detected |
 | 1081 | CPU background loop watchdog timeout |
