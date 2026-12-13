@@ -51,7 +51,7 @@ Ethernet-binary multi-axis status query used by the AAMotion API (being deprecat
 
 ## Overview
 
-`AllStat` is a function (not a stored value): the AAMotion API calls it to query many statuses across multiple axes in one round-trip instead of reading each keyword on each axis separately. It works over all of the controller's command channels (the two RS-232 ports, CAN and Ethernet); the AAMotion API uses the **Ethernet Binary** path, where the reply is a packed block of 32-bit values whose layout depends on which axes and which status groups were requested. Over the other channels the same values are returned using that channel's normal parameter-reply format.
+`AllStat` is a function that the AAMotion API calls to read multiple statuses across several axes in one round-trip. It works over both RS-232 ports, CAN and Ethernet. The **V1 Ethernet Binary** reply used by AAMotion contains 64-bit values in big-endian order, separated by commas and terminated by `>`. CAN still returns 32-bit values, and RS-232 uses its normal parameter-reply format.
 
 > **Deprecation:** `AllStat` is scheduled to be deprecated / revamped. Avoid relying on it for new integrations.
 
@@ -82,10 +82,11 @@ The number of values returned therefore depends on the requested axes and groups
 | 7 (0x080) | Lock & events | LockEn, LockCntr, LockVal, EventOn, EventCntr, EventNextPos, EventSelect |
 | 8 (0x100) | User parameters | UserParam[1]–[5] |
 | 9 (0x200) | Added extras | DInPortHigh, BoardTemp |
+| 10 (0x400, 1024) | Force and repeat status | `MotionSamples[4]`, `ForceSamples[1]`, `ForceSamples[2]`, `ForceSamples[3]`, `ForceSamples[4]`, `ForceInTStat`, `RptCounter`, `EncStatReg` |
 
-A further table entry exists in firmware (force / repeat: MotionSamples, ForceSamples, ForceInTStat, RptCounter), but no group-mask bit is wired to it on either firmware branch — bits beyond `0x200` therefore return nothing.
+On firmware that supports group 10, a raw `AllStat` query returns these eight values in the listed order for each selected axis. Older firmware ignores bit 10. Keep bit 10 clear if your decoder supports only groups 0–9, especially when reading multiple axes, because the extra values shift the start of the next axis's data.
 
-The exact property list of each group is fixed in firmware and is shared with Agito PCSuite, which knows how to decode the reply. Group contents may change between firmware releases (the [Identity](Identity.md) feature-flag words advertise some of these changes), so the block should only be parsed against the firmware version that produced it.
+The exact property list of each group is fixed for a given firmware version. Group contents may change between firmware releases (the [Identity](Identity.md) feature-flag words advertise some of these changes), so the block should only be parsed against the firmware version that produced it.
 
 ## Examples
 

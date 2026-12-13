@@ -74,11 +74,11 @@
       "keyword": "AllStat",
       "last_updated": "2026-06-02",
       "doc_revision": "2026.06",
-      "sha256": "d88359bec2352977a5117288609a670e1ab14442f6ae19a756d9414a024118fb",
+      "sha256": "51faa3667b61598a0060d344c6f5f2b486d6c3e7b26683430d82fdb9c7bedef6",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/01-system/01-status/AllStat.zh.md",
-          "sha256": "305b9779715c5ee2145b2d47eee49d981e0c0306a5f7797e7226ef403b4aeea5"
+          "sha256": "b48a6566c29bc051a63b4c9262d3e9f244e281863e5eb52ceec2b751d446469f"
         }
       }
     },

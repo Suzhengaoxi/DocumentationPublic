@@ -52,7 +52,7 @@ AAMotion API 使用的以太网二进制多轴状态查询（正在被弃用）�
 
 ## 概述
 
-`AllStat` 是一个函数（而非存储值）：AAMotion API 调用它在一次往返中查询多个轴上的多项状态，而无需在每个轴上逐个读取每个关键字。它可在控制器的所有命令通道上工作（两个 RS-232 端口、CAN 和以太网）；AAMotion API 使用**以太网二进制**路径，其回复为一个紧凑的 32 位值块，其布局取决于所请求的轴和状态组。在其他通道上，相同的值会以该通道的常规参数回复格式返回。
+AAMotion API 调用 `AllStat` 函数，在一次往返中读取多个轴的多项状态。该函数支持两个 RS-232 端口、CAN 和以太网。AAMotion 使用的 **V1 以太网二进制**回复包含按大端字节序编码的 64 位值，各值以逗号分隔，回复以 `>` 结束。CAN 仍返回 32 位值，RS-232 则使用常规参数回复格式。
 
 > **弃用：** `AllStat` 计划被弃用/改版。在新集成中请避免依赖它。
 
@@ -83,10 +83,11 @@ AAMotion API 使用的以太网二进制多轴状态查询（正在被弃用）�
 | 7 (0x080) | Lock & events | LockEn, LockCntr, LockVal, EventOn, EventCntr, EventNextPos, EventSelect |
 | 8 (0x100) | User parameters | UserParam[1]–[5] |
 | 9 (0x200) | Added extras | DInPortHigh, BoardTemp |
+| 10 (0x400, 1024) | 力与重复状态 | `MotionSamples[4]`, `ForceSamples[1]`, `ForceSamples[2]`, `ForceSamples[3]`, `ForceSamples[4]`, `ForceInTStat`, `RptCounter`, `EncStatReg` |
 
-固件中还存在一个进一步的表项（force / repeat：MotionSamples, ForceSamples, ForceInTStat, RptCounter），但在两个固件分支上都没有组掩码位连接到它——因此 `0x200` 之外的位不会返回任何内容。
+在支持组 10 的固件上，直接向固件发送 `AllStat` 查询时，每个选中的轴均按表中顺序返回这八个值。较早的固件会忽略 bit 10。如果解码器仅支持组 0–9，请将 bit 10 保持为 0，尤其是在读取多个轴时，因为额外的值会改变下一个轴的数据起始位置。
 
-每个组的精确属性列表在固件中是固定的，并与 Agito PCSuite 共享，后者知道如何解码该回复。组内容可能在固件版本之间变化（[Identity](Identity.md) 特性标志字会通告其中一些变化），因此该块只应针对生成它的固件版本进行解析。
+每个固件版本中，各组的属性列表是固定的。组内容可能在固件版本之间变化（[Identity](Identity.md) 特性标志字会通告其中一些变化），因此该块只应针对生成它的固件版本进行解析。
 
 ## 示例
 
