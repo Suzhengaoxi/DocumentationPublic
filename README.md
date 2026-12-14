@@ -12,15 +12,15 @@ request there.** A document is published here when its entry in Documentation's
 again whenever its source in Documentation changes, and its PDFs are built again
 whenever their cover, version or revision history there changes too.
 
-A document is published here as its renditions: its PDFs, as release assets,
-and its item in `promotion.json`. Only a document whose whitelist entry has
+A document is published here as its renditions: its PDFs and, where it has
+them, its HTML editions, as release assets, and its item in `promotion.json`. Only a document whose whitelist entry has
 `publish: pages`, the keyword reference first, also has its pages in this
 repository, at the path its item names, for browsing page by page or for
 external tools.
 
 Each promotion that changes this repository is tagged `promotion-1.N`. A
-document's PDFs, one per language, are assets of the release of the tag that
-first published its current version; `promotion.json` names that release. The
-keyword reference's item also names, as `pdf_commit`, the Documentation commit
-its PDFs were built from. A withdrawn document's PDFs are deleted from every
-release; a superseded one's stay.
+document's PDFs and HTML editions, one per language, are assets of the release
+of the tag that first published its current version; `promotion.json` names
+that release. The keyword reference's item also names, as `pdf_commit`, the
+Documentation commit its PDFs were built from. A withdrawn document's PDFs and
+HTML editions are deleted from every release; a superseded one's stay.

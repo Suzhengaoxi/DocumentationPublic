@@ -77,6 +77,10 @@ The array index selects which status counter or bit the thread waits on:
 | 32 | Digital input 13 | 0 or 1 |
 | 33 | Digital input 14 | 0 or 1 |
 
+In firmware with the selector 10 correction, `WaitStatus[10]` matches `1` when bit 3 (normal stop request), bit 16 (controlled stop request), or both bits are set in [MotionStat](../../10-motion/05-motion-status/MotionStat.md). It matches `0` only when both bits are clear. A stop request can be active while the axis is still moving.
+
+Earlier firmware shifted the combined stop-request mask right by three bits. While bit 16 was set, the resulting value matched neither `0` nor `1`, so the wait stayed pending for either target.
+
 ## Examples
 
 ```text

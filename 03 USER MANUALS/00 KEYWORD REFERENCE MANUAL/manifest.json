@@ -10383,11 +10383,11 @@
       "keyword": "WaitStatus",
       "last_updated": "2026-05-29",
       "doc_revision": "2026.06",
-      "sha256": "2eb8d591f1c2fd94c66dc33ec2a391ce58a4366fe49b0429a7ef150d48ea229b",
+      "sha256": "1cf6be619e36f2b50749776d43647bbb7e999d243dece9f99faa0dd3c3e98926",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/17-user-program/03-stack-operation/WaitStatus.zh.md",
-          "sha256": "148feff974a4071a32c16c8b07df28732ac30550c6b5e5a83a1dd43f45e9d3b9"
+          "sha256": "cda28e6ab742a41ca0a64d02c5c9f6d99640b2314f76b47e7be0e11c5bbbfb9b"
         }
       }
     },
