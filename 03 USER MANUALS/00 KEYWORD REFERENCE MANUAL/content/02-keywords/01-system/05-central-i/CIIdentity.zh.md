@@ -62,7 +62,7 @@ language: zh-CN
 | [18] | App/FPGA version — owner | 结构化版本：构建所有者字段 |
 | [19] | App/FPGA version — sub-version | 结构化版本：子版本号 |
 | [20] | Communication version | 远程通信层版本 |
-| [21] | Amplifier version | 驱动器固件版本 |
+| [21] | Amplifier version | 驱动器硬件版本；AGA155 在此报告其机械版本（1、2 或 3） |
 | [22] | FPGA size | 远程 FPGA 大小描述符 |
 
 对于**仿真**设备类型，主控制器不读取真实远程设备；相反，它写入默认通道数量（元素 [5]–[9]），以便上位机仍能看到合理的接口。
@@ -91,7 +91,7 @@ Central-i v5 将数组扩展为 24 个元素，新增一个字段：
 
 | Index | Field | Meaning |
 |-------|-------|---------|
-| [23] | Amplifier variant | 驱动器硬件变体描述符 |
+| [23] | Amplifier variant | 驱动器硬件变体描述符；AGA155 在此报告其额定电流：3 = 2A03，6 = 2A06，10 = 2A10 |
 
 元素 [1]–[22] 相对 v4 未变更。
 

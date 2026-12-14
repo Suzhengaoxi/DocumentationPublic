@@ -672,11 +672,11 @@
       "keyword": "CIIdentity",
       "last_updated": "2026-11-30",
       "doc_revision": "2026.11",
-      "sha256": "a386c0c6f75fadc32d3dc219166d3cab8b295ead19802169011eb4f240b0634e",
+      "sha256": "5e9c21edce312563229ebdeb7b98f525f0b84d1543f72575c08e36a28c3258ba",
       "variants": {
         "zh-CN": {
           "path": "02-keywords/01-system/05-central-i/CIIdentity.zh.md",
-          "sha256": "c6a4dacd2062aa2f053e20dd6b9d3f18f2cbcf58f318c0943e65aa41eaa6e4cf"
+          "sha256": "d4e30ae709a2b043ee17e3b618d5ff8db6e9928e6545ea07f18303eb1bf3557c"
         }
       }
     },

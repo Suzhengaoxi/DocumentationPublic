@@ -61,7 +61,7 @@ The elements describe the remote unit's class, firmware/FPGA versions, channel c
 | [18] | App/FPGA version — owner | Structured version: build owner field |
 | [19] | App/FPGA version — sub-version | Structured version: sub-version |
 | [20] | Communication version | Remote communication-layer version |
-| [21] | Amplifier version | Amplifier firmware version |
+| [21] | Amplifier version | Amplifier hardware revision; an AGA155 reports its mechanical revision here (1, 2 or 3) |
 | [22] | FPGA size | Remote FPGA size descriptor |
 
 For a **simulated** device type, the master does not read a real remote; instead it writes default channel counts (elements [5]–[9]) so the host still sees a plausible interface.
@@ -90,7 +90,7 @@ Central-i v5 extends the array to 24 elements, adding one further field:
 
 | Index | Field | Meaning |
 |-------|-------|---------|
-| [23] | Amplifier variant | Amplifier hardware-variant descriptor |
+| [23] | Amplifier variant | Amplifier hardware-variant descriptor; an AGA155 reports its current rating here: 3 = 2A03, 6 = 2A06, 10 = 2A10 |
 
 Elements [1]–[22] are unchanged from v4.
 
