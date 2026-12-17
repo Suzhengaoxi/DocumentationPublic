@@ -4,7 +4,7 @@ summary: Bit-mapped settling state of the always-on window and post-motion windo
 availability:
 - controller
 - ci-master
-can_code: 977
+can_code: 979
 attributes:
   access: ro
   scope: axis

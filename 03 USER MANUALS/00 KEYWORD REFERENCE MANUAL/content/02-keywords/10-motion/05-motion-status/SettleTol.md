@@ -4,7 +4,7 @@ summary: Position tolerances of settling windows A, B, C and the always-on windo
 availability:
 - controller
 - ci-master
-can_code: 978
+can_code: 980
 attributes:
   access: rw
   scope: axis

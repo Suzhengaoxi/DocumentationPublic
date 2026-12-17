@@ -4,7 +4,7 @@ summary: 到位窗口 A、B、C 和常开窗口的位置容差。
 availability:
 - controller
 - ci-master
-can_code: 978
+can_code: 980
 attributes:
   access: rw
   scope: axis

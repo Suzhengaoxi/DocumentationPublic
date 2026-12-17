@@ -4,7 +4,7 @@ summary: 按位报告常开窗口和运动后窗口 A、B、C 的到位状态。
 availability:
 - controller
 - ci-master
-can_code: 977
+can_code: 979
 attributes:
   access: ro
   scope: axis

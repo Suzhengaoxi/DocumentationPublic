@@ -4,7 +4,7 @@ summary: Move time and per-window settle times of the last motion, in millisecon
 availability:
 - controller
 - ci-master
-can_code: 980
+can_code: 982
 attributes:
   access: ro
   scope: axis

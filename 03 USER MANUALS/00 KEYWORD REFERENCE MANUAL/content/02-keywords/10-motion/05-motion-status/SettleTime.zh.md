@@ -4,7 +4,7 @@ summary: SettleStat 各位置位前，误差需在对应窗口内保持的驻留
 availability:
 - controller
 - ci-master
-can_code: 979
+can_code: 981
 attributes:
   access: rw
   scope: axis

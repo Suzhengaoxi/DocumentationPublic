@@ -4,7 +4,7 @@ summary: 上次运动的运动时间及各窗口的整定时间，单位 ms。
 availability:
 - controller
 - ci-master
-can_code: 980
+can_code: 982
 attributes:
   access: ro
   scope: axis
